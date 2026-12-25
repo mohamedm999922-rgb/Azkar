@@ -1,6 +1,6 @@
 {
-  "latestVersion": "1.0.7",
-  "versionCode": 8,
-  "apkUrl": "https://muse.ai/files/1386771921194074/30106054625674013/dq51s6glsth6gef30r4zkex3/azkar-arm64-v1.0.7.apk",
-  "notes": "إصلاح صفحات المصحف، مركز الحفظ والتسميع زي مسبار، اختبار اليوم وأخطائي."
+  "latestVersion": "1.0.8",
+  "versionCode": 9,
+  "apkUrl": "https://muse.ai/files/1386771921194074/1738816774522349/8ews5elmms1fdrx39h7nq9oi/azkar-arm64-v1.0.8.apk",
+  "notes": "نموذج التسميع الكبير، صفحة المصحف في التسميع تظهر تلقائيًا، شكل المصحف زي المطبوع، وإصلاح التحديد والصوت والقائمة."
 }
