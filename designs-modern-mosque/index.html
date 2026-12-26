@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>أذكاري — أشكال مسجد حديث</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;font-family:Cairo,system-ui,sans-serif;background:linear-gradient(180deg,#fffaf0,#f3fbf6 45%,#fff5f7);color:#24312b}
+header{padding:34px 20px 10px;text-align:center;max-width:760px;margin:auto}
+header .kicker{display:inline-block;background:#fff;border:1px solid #eadfc8;color:#8a6d2f;padding:5px 14px;border-radius:999px;font-weight:800;font-size:13px;box-shadow:0 4px 16px #0000000d}
+h1{margin:14px 0 6px;font-size:clamp(30px,7vw,46px);font-weight:900;line-height:1.25}
+header p{margin:0;color:#5c6b62;font-size:16px;line-height:1.9}
+.credit{margin-top:10px;font-weight:800;color:#8a6d2f}
+#bar{position:sticky;top:10px;z-index:50;margin:18px auto 4px;max-width:620px;width:calc(100% - 28px);background:#ffffffee;backdrop-filter:blur(10px);border:1px solid #e7ddc9;border-radius:18px;padding:10px 14px;display:flex;align-items:center;gap:10px;box-shadow:0 10px 30px #5b4a1f1f}
+#bar span{flex:1;font-weight:800;font-size:14px}
+button{font-family:inherit;cursor:pointer;border:0;transition:transform .15s ease,box-shadow .15s ease,background .2s}
+button:active{transform:scale(.96)}
+#copyTop{background:#24312b;color:#fff;border-radius:12px;padding:9px 16px;font-weight:800}
+main{max-width:1180px;margin:auto;padding:22px 16px 50px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:34px}
+.card{opacity:0;transform:translateY(26px);transition:opacity .6s ease,transform .6s ease}
+.card.show{opacity:1;transform:none}
+.cardHead{display:flex;align-items:center;gap:14px;margin:0 4px 14px}
+.num{width:44px;height:44px;border-radius:14px;display:grid;place-items:center;color:#fff;font-size:22px;font-weight:900;flex:none;box-shadow:0 8px 18px #0002}
+.cardHead h2{margin:0;font-size:23px;font-weight:900;line-height:1.3}
+.cardHead p{margin:2px 0 0;color:#617066;font-size:14px;line-height:1.7}
+.appIcon{margin-inline-start:auto;text-align:center;flex:none}
+.appIcon .ic{width:68px;height:68px;border-radius:19px;overflow:hidden;box-shadow:0 12px 24px #0003,inset 0 0 0 1px #ffffff88}
+.appIcon small{display:block;margin-top:4px;font-weight:800;font-size:12px;color:#526157}
+/* phone */
+.phone{margin:auto;width:min(100%,390px);aspect-ratio:390/800;background:#111;border-radius:46px;padding:11px;box-shadow:0 30px 60px #3a2f141f,0 8px 20px #0003}
+.screen{height:100%;border-radius:37px;overflow:hidden;position:relative;display:flex;flex-direction:column;background:var(--bg);color:var(--ink)}
+.status{display:flex;justify-content:space-between;padding:12px 22px 2px;font-size:12px;font-weight:800;direction:ltr}
+.top{display:flex;align-items:center;padding:8px 18px 4px;gap:10px}
+.top .logo{width:42px;height:42px;border-radius:13px;overflow:hidden;flex:none;box-shadow:0 6px 14px #0002}
+.top h3{margin:0;font-size:21px;font-weight:900;line-height:1.2}
+.top small{color:var(--muted);font-weight:700;font-size:11.5px}
+.bell{margin-inline-start:auto;width:40px;height:40px;border-radius:13px;background:#ffffffc9;display:grid;place-items:center;color:var(--primary);box-shadow:0 4px 12px #00000012}
+.hero{margin:10px 14px 0;border-radius:26px;overflow:hidden;position:relative;box-shadow:0 14px 28px #0000001c;flex:none}
+.hero svg{display:block;width:100%;height:auto}
+.sunGlow{animation:glow 3.2s ease-in-out infinite;transform-origin:center}
+@keyframes glow{0%,100%{opacity:.55}50%{opacity:1}}
+.rays{animation:spin 46s linear infinite;transform-origin:200px 92px}
+@keyframes spin{to{transform:rotate(360deg)}}
+.next{position:absolute;inset-inline:14px;bottom:12px;background:#fffffff0;backdrop-filter:blur(8px);border-radius:19px;padding:10px 16px;display:flex;align-items:center;gap:12px;box-shadow:0 10px 22px #0002}
+.next small{display:block;color:var(--muted);font-weight:800;font-size:11px}
+.next b{font-size:19px;font-weight:900}
+.count{margin-inline-start:auto;text-align:center;background:var(--primary);color:#fff;border-radius:14px;padding:6px 12px;min-width:92px}
+.count small{color:#ffffffcc}
+.count b{font-size:17px;direction:ltr;display:block;line-height:1.2}
+.times{margin:13px 14px 0;background:#ffffffd9;border:1px solid #ffffff;border-radius:22px;padding:11px 8px 7px;box-shadow:0 8px 20px #0000000d}
+.times h4{margin:0 10px 8px;font-size:14px;font-weight:900;display:flex;justify-content:space-between}
+.times h4 span{color:var(--muted);font-size:11px;font-weight:700}
+.trow{display:grid;grid-template-columns:repeat(6,1fr);text-align:center}
+.t{padding:7px 0 6px;border-radius:14px}
+.t svg{width:19px;height:19px;color:var(--accent)}
+.t small{display:block;font-weight:800;color:var(--muted);font-size:11px}
+.t b{font-size:12.5px;direction:ltr;display:block}
+.t.on{background:var(--soft);outline:1.5px solid var(--primary)}
+.t.on small{color:var(--primary)}
+.sections{margin:13px 14px 0}
+.sections h4{margin:0 4px 9px;font-size:14px;font-weight:900}
+.grid{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
+.sec{background:#fff;border-radius:18px;padding:11px 2px 8px;text-align:center;box-shadow:0 6px 16px #0000000d;border:1px solid #00000006}
+.sec .si{width:38px;height:38px;margin:auto;border-radius:13px;background:var(--soft);color:var(--primary);display:grid;place-items:center}
+.sec small{display:block;margin-top:5px;font-weight:800;font-size:11px}
+.sec svg,.bell svg,.nav svg{width:21px;height:21px}
+.wird{margin:12px 14px 0;background:linear-gradient(120deg,var(--primary),var(--primary2));color:#fff;border-radius:21px;padding:13px 16px;display:flex;align-items:center;gap:12px;box-shadow:0 12px 24px #0002}
+.wird b{font-size:15px}.wird small{display:block;opacity:.85;font-weight:700;font-size:11.5px}
+.ring{margin-inline-start:auto;width:46px;height:46px;border-radius:50%;background:conic-gradient(#fff 0 68%,#ffffff44 68% 100%);display:grid;place-items:center;flex:none}
+.ring i{width:36px;height:36px;border-radius:50%;background:var(--primary);display:grid;place-items:center;font-style:normal;font-weight:900;font-size:12px}
+.spacer{flex:1}
+.foot{text-align:center;color:var(--muted);font-size:10.5px;font-weight:700;padding:6px}
+.nav{margin:0 12px 12px;background:#fffffff2;border-radius:24px;display:grid;grid-template-columns:repeat(5,1fr);padding:8px 4px;box-shadow:0 12px 26px #0000001a}
+.nav div{text-align:center;color:#93a198;font-size:10.5px;font-weight:800;padding:5px 0 3px;border-radius:16px}
+.nav div.on{color:var(--primary);background:var(--soft)}
+.nav svg{display:block;margin:auto}
+.actions{display:flex;gap:10px;max-width:390px;margin:16px auto 0}
+.choose{flex:1.4;padding:15px;border-radius:17px;color:#fff;font-size:17px;font-weight:900;box-shadow:0 12px 24px #0002}
+.copy{flex:1;padding:15px;border-radius:17px;background:#fff;border:2px solid #e3dac6;font-size:15px;font-weight:900;color:#435249}
+.card.picked .phone{outline:4px solid var(--pick);outline-offset:5px}
+#toast{position:fixed;bottom:26px;inset-inline:0;margin:auto;width:fit-content;max-width:90vw;background:#24312b;color:#fff;padding:13px 22px;border-radius:16px;font-weight:800;box-shadow:0 16px 36px #0005;opacity:0;pointer-events:none;transform:translateY(14px);transition:.3s;z-index:99;text-align:center}
+#toast.show{opacity:1;transform:none}
+footer{text-align:center;padding:6px 20px 42px;color:#68766c;font-weight:700;line-height:2}
+@media(max-width:430px){main{padding-inline:10px}.phone{border-radius:40px}.screen{border-radius:32px}}
+</style>
+</head>
+<body>
+<header>
+  <span class="kicker">معاينة أشكال جديدة — قبل التطبيق</span>
+  <h1>أذكاري على طراز<br>مسجد حديث منوّر</h1>
+  <p>أربعة اتجاهات مختلفة، كلها مسجد عصري جميل مضيء — من غير الكحلي الليلي. شوف كل شاشة كاملة وأيقونة البرنامج، واختار اللي يعجبك.</p>
+  <div class="credit">إعداد محمد مجدي</div>
+</header>
+<div id="bar"><span id="barText">لسه ما اخترتش — دوس «أختار الشكل ده» تحت أي اتجاه</span><button id="copyTop">نسخ الاختيار</button></div>
+<main id="main"></main>
+<footer>المواقيت اللي في المعاينة مثال للشكل بس، وفي البرنامج هتكون مواقيت مكانك الحقيقية.<br>إعداد محمد مجدي</footer>
+<div id="toast"></div>
+
+<script>
+const I={
+ home:'<path d="M4 11l8-7 8 7v9a1 1 0 0 1-1 1h-5v-6h-4v6H5a1 1 0 0 1-1-1z"/>',
+ adhkar:'<path d="M12 6c-2-1.6-4.5-2-8-2v14c3.5 0 6 .4 8 2 2-1.6 4.5-2 8-2V4c-3.5 0-6 .4-8 2z"/><path d="M12 6v14"/>',
+ quran:'<path d="M5 3h13a1 1 0 0 1 1 1v16H6a2 2 0 0 1-2-2V4a1 1 0 0 1 1-1z"/><path d="M4 18a2 2 0 0 1 2-2h13"/><path d="M15.5 7.5a3.4 3.4 0 1 0 1.8 4.6 4.2 4.2 0 0 1-1.8-4.6z"/>',
+ tasbeeh:'<circle cx="12" cy="12" r="7.5" stroke-dasharray="0.1 4.05" stroke-linecap="round"/><circle cx="12" cy="12" r="2.6"/>',
+ more:'<rect x="4" y="4" width="7" height="7" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="7" height="7" rx="2"/><rect x="13" y="13" width="7" height="7" rx="2"/>',
+ bell:'<path d="M6 16v-5a6 6 0 1 1 12 0v5l1.5 3h-15z"/><path d="M10 21a2.2 2.2 0 0 0 4 0"/>',
+ sun:'<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.5 4.5l1.4 1.4M18 18l1.4 1.4M19.5 4.5L18.1 5.9M6 18l-1.4 1.4"/>',
+ moon:'<path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5z"/>',
+ sunrise:'<path d="M6 18a6 6 0 0 1 12 0"/><path d="M12 6V3M4.9 10.9L3 9M19.1 10.9L21 9M2 21h20M2 18h2M20 18h2"/>',
+ sunset:'<path d="M6 18a6 6 0 0 1 12 0"/><path d="M12 3v3M4.9 9L3 10.9M19.1 9L21 10.9M2 21h20M2 18h2M20 18h2"/>'
+};
+const icon=(n,w)=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="${w||1.9}" stroke-linecap="round" stroke-linejoin="round">${I[n]}</svg>`;
+
+function mosque(t,variant){
+ const dome=[
+  `<path d="M128 128 C128 92 162 84 200 52 C238 84 272 92 272 128 Z" fill="${t.dome}"/><path d="M150 126 C156 100 178 90 200 70 C222 90 244 100 250 126Z" fill="#ffffff55"/>`,
+  `<path d="M126 128 L146 96 L178 96 L200 66 L222 96 L254 96 L274 128Z" fill="${t.dome}"/><path d="M158 126 L176 104 L200 82 L224 104 L242 126Z" fill="#ffffff44"/>`,
+  `<path d="M136 128 C140 88 176 72 200 40 C224 72 260 88 264 128Z" fill="${t.dome}"/><path d="M200 48 L200 128 M168 82 C178 104 182 116 183 128 M232 82 C222 104 218 116 217 128" stroke="#ffffff88" stroke-width="3" fill="none"/>`,
+  `<path d="M130 128 C118 94 168 82 200 46 C232 82 282 94 270 128Z" fill="${t.dome}"/><path d="M200 46 C190 78 188 104 190 128 M200 46 C210 78 212 104 210 128" stroke="#ffffff66" stroke-width="3" fill="none"/>`
+ ][variant];
+ const minaret=(x,h)=>`<rect x="${x}" y="${196-h}" width="17" height="${h}" rx="7" fill="${t.wall}"/><path d="M${x-4} ${200-h} L${x+8.5} ${168-h} L${x+21} ${200-h}Z" fill="${t.dome}"/><rect x="${x-3}" y="${222-h}" width="23" height="7" rx="3.5" fill="${t.accent}"/><rect x="${x+5}" y="${238-h}" width="7" height="26" rx="3.5" fill="${t.glass}"/>`;
+ const arch=(x,y,w,h)=>`<path d="M${x} ${y+h} V${y+w/2} A${w/2} ${w/2} 0 0 1 ${x+w} ${y+w/2} V${y+h}Z" fill="${t.glass}"/>`;
+ return `<svg viewBox="0 0 400 252" role="img" aria-label="مسجد حديث منوّر">
+  <defs><linearGradient id="sky${variant}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${t.sky1}"/><stop offset="1" stop-color="${t.sky2}"/></linearGradient>
+  <radialGradient id="sun${variant}"><stop offset="0" stop-color="#fff8d6"/><stop offset=".55" stop-color="#ffe9a3" stop-opacity=".85"/><stop offset="1" stop-color="#ffe9a3" stop-opacity="0"/></radialGradient></defs>
+  <rect width="400" height="252" fill="url(#sky${variant})"/>
+  <g class="rays" opacity=".35" stroke="#fff3c4" stroke-width="7" stroke-linecap="round">${Array.from({length:8},(_,i)=>{const a=i*Math.PI/4;return `<line x1="${200+52*Math.cos(a)}" y1="${92+52*Math.sin(a)}" x2="${200+74*Math.cos(a)}" y2="${92+74*Math.sin(a)}"/>`}).join('')}</g>
+  <circle class="sunGlow" cx="200" cy="92" r="86" fill="url(#sun${variant})"/>
+  <circle cx="200" cy="92" r="27" fill="#fff3bd"/>
+  <ellipse cx="70" cy="58" rx="42" ry="13" fill="#ffffffaa"/><ellipse cx="332" cy="46" rx="48" ry="14" fill="#ffffff99"/>
+  ${minaret(52,128)}${minaret(331,128)}
+  <rect x="92" y="126" width="216" height="92" rx="10" fill="${t.wall}"/>
+  ${dome}
+  <rect x="122" y="122" width="156" height="10" rx="5" fill="${t.accent}"/>
+  <line x1="200" y1="52" x2="200" y2="30" stroke="${t.accent}" stroke-width="4" stroke-linecap="round"/>
+  <path d="M209 22a10 10 0 1 0 4 13 12 12 0 0 1-4-13z" fill="${t.accent}"/>
+  ${arch(112,150,26,52)}${arch(150,142,30,60)}${arch(220,142,30,60)}${arch(262,150,26,52)}
+  ${arch(186,158,28,60)}
+  <path d="M186 218 V172 A14 14 0 0 1 214 172 V218Z" fill="${t.primary}"/>
+  <rect x="0" y="216" width="400" height="36" fill="${t.ground}"/>
+  <path d="M168 252 L192 218 H208 L232 252Z" fill="#ffffff88"/>
+  <circle cx="86" cy="210" r="15" fill="${t.tree}"/><rect x="83" y="218" width="6" height="14" fill="#8a6a48"/>
+  <circle cx="316" cy="210" r="15" fill="${t.tree}"/><rect x="313" y="218" width="6" height="14" fill="#8a6a48"/>
+  <circle cx="130" cy="226" r="4" fill="${t.accent}"/><circle cx="272" cy="226" r="4" fill="${t.accent}"/><circle cx="104" cy="236" r="3" fill="#fff"/><circle cx="298" cy="236" r="3" fill="#fff"/>
+ </svg>`;
+}
+function appIcon(t,variant){
+ return `<svg viewBox="0 0 100 100" width="100%" height="100%">
+ <defs><linearGradient id="ai${variant}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${t.sky1}"/><stop offset="1" stop-color="${t.sky2}"/></linearGradient></defs>
+ <rect width="100" height="100" fill="url(#ai${variant})"/>
+ <circle cx="50" cy="38" r="24" fill="#fff3bd" opacity=".9"/>
+ <rect x="14" y="40" width="7" height="42" rx="3" fill="${t.wall}"/><path d="M11 42 L17.5 28 L24 42Z" fill="${t.dome}"/>
+ <rect x="79" y="40" width="7" height="42" rx="3" fill="${t.wall}"/><path d="M76 42 L82.5 28 L89 42Z" fill="${t.dome}"/>
+ <path d="M28 58 C28 42 42 38 50 26 C58 38 72 42 72 58Z" fill="${t.dome}"/>
+ <rect x="24" y="56" width="52" height="27" rx="4" fill="${t.wall}"/>
+ <path d="M43 83 V68 A7 7 0 0 1 57 68 V83Z" fill="${t.primary}"/>
+ <path d="M30 78 V68 A4 4 0 0 1 38 68 V78Z M62 78 V68 A4 4 0 0 1 70 68 V78Z" fill="${t.glass}"/>
+ <line x1="50" y1="26" x2="50" y2="17" stroke="${t.accent}" stroke-width="2.4" stroke-linecap="round"/>
+ <path d="M55 11a5.5 5.5 0 1 0 2 7 6.5 6.5 0 0 1-2-7z" fill="${t.accent}"/>
+ <rect y="82" width="100" height="18" fill="${t.ground}"/></svg>`;
+}
+
+const themes=[
+ {name:'رخام أبيض وزمرد',desc:'مسجد حديث أبيض نضيف، قبة زجاج زمردية ودهبي خفيف — هادي وفخم.',bg:'#f4fbf6',ink:'#1e332a',muted:'#6b7f73',primary:'#0e7a5f',primary2:'#12a37c',accent:'#c9a227',soft:'#e2f4ea',sky1:'#cdeedd',sky2:'#fff6da',dome:'#0e9a76',wall:'#ffffff',glass:'#bfe9d8',ground:'#cdeeda',tree:'#2e9e6b'},
+ {name:'حجر رملي وطيني',desc:'مسجد عصري بحجر رملي دافئ وأقواس طينية، إحساس شمس العصر والهدوء.',bg:'#fff9ef',ink:'#3a2a1e',muted:'#8a7663',primary:'#b4552d',primary2:'#d97b3f',accent:'#d99a3d',soft:'#fbe9d7',sky1:'#ffe3c2',sky2:'#fff8ec',dome:'#c96a3b',wall:'#fdf3e3',glass:'#f6cf9f',ground:'#f3ddba',tree:'#7d9b4e'},
+ {name:'زجاج نعناعي مستقبلي',desc:'مسجد زجاجي خفيف بخطوط عصرية مدببة، نعناعي وسماوي فاتح منوّر.',bg:'#effcfb',ink:'#17383a',muted:'#638487',primary:'#0891a5',primary2:'#12b5a5',accent:'#f2b04e',soft:'#dcf5f2',sky1:'#c8f2f4',sky2:'#f4fff8',dome:'#17b6c9',wall:'#ffffff',glass:'#aee6ee',ground:'#c9f0e4',tree:'#2fae8f'},
+ {name:'وردي الفجر',desc:'مسجد حديث بلون وردي ولافندر وقت الفجر، ناعم ودافئ ومبهج.',bg:'#fff6f8',ink:'#3d2733',muted:'#8d7180',primary:'#9d4a6e',primary2:'#c25e85',accent:'#e0a458',soft:'#fbe4ec',sky1:'#f6d9ec',sky2:'#fff3e2',dome:'#b85c82',wall:'#fffafd',glass:'#f3c6da',ground:'#f6dbe4',tree:'#7fae7a'}
+];
+const times=[['الفجر','5:12','moon'],['الشروق','6:38','sunrise'],['الظهر','11:52','sun'],['العصر','2:47','sun'],['المغرب','5:06','sunset'],['العشاء','6:29','moon']];
+const secs=[['الرئيسية','home'],['الأذكار','adhkar'],['القرآن','quran'],['المسبحة','tasbeeh'],['المزيد','more']];
+let picked=null;
+
+document.getElementById('main').innerHTML=themes.map((t,i)=>`
+<article class="card" id="card${i}" style="--pick:${t.primary}">
+ <div class="cardHead">
+   <div class="num" style="background:${t.primary}">${i+1}</div>
+   <div><h2>${t.name}</h2><p>${t.desc}</p></div>
+   <div class="appIcon"><div class="ic">${appIcon(t,i)}</div><small>أيقونة البرنامج</small></div>
+ </div>
+ <div class="phone"><div class="screen" style="--bg:${t.bg};--ink:${t.ink};--muted:${t.muted};--primary:${t.primary};--primary2:${t.primary2};--accent:${t.accent};--soft:${t.soft}">
+   <div class="status"><span>9:41</span><span>▰▰▰▱ &nbsp;▭</span></div>
+   <div class="top"><div class="logo">${appIcon(t,i+10)}</div>
+     <div><h3>أذكاري</h3><small>السبت ٢٦ ديسمبر • ٧ رجب</small></div>
+     <div class="bell">${icon('bell')}</div></div>
+   <div class="hero">${mosque(t,i)}
+     <div class="next"><div><small>الصلاة الجاية</small><b>العشاء 6:29 م</b></div>
+       <div class="count"><small>باقي عليها</small><b class="cd">01:24:36</b></div></div></div>
+   <div class="times"><h4>مواقيت الصلاة <span>مثال للمعاينة</span></h4>
+     <div class="trow">${times.map((x,j)=>`<div class="t ${j===5?'on':''}">${icon(x[2],1.8)}<small>${x[0]}</small><b>${x[1]}</b></div>`).join('')}</div></div>
+   <div class="sections"><h4>الأقسام الخمسة</h4>
+     <div class="grid">${secs.map(s=>`<div class="sec"><div class="si">${icon(s[1])}</div><small>${s[0]}</small></div>`).join('')}</div></div>
+   <div class="wird"><div><b>وِرد اليوم</b><small>كمّل أذكار المساء وحصن المسلم</small></div>
+     <div class="ring"><i>68%</i></div></div>
+   <div class="spacer"></div>
+   <div class="foot">إعداد محمد مجدي</div>
+   <nav class="nav">${secs.map((s,j)=>`<div class="${j===0?'on':''}">${icon(s[1])}${s[0]}</div>`).join('')}</nav>
+ </div></div>
+ <div class="actions">
+   <button class="choose" style="background:linear-gradient(120deg,${t.primary},${t.primary2})" onclick="pick(${i})">أختار الشكل ده ✓</button>
+   <button class="copy" onclick="copyPick(${i})">نسخ الاختيار</button>
+ </div>
+</article>`).join('');
+
+const toast=m=>{const e=document.getElementById('toast');e.textContent=m;e.classList.add('show');setTimeout(()=>e.classList.remove('show'),2600)};
+function pick(i){picked=i;document.querySelectorAll('.card').forEach((c,j)=>c.classList.toggle('picked',j===i));
+ document.getElementById('barText').textContent=`اختيارك: الاتجاه رقم ${i+1} — ${themes[i].name}`;
+ toast(`تمام، اخترت رقم ${i+1}: ${themes[i].name}`);}
+async function copyText(s){try{await navigator.clipboard.writeText(s)}catch(e){const ta=document.createElement('textarea');ta.value=s;document.body.appendChild(ta);ta.select();document.execCommand('copy');ta.remove()}toast('اتنسخ، ابعته في المحادثة ✓')}
+function copyPick(i){pick(i);copyText(`اخترت الاتجاه رقم ${i+1}: ${themes[i].name} — مسجد حديث منوّر لأذكاري`)}
+document.getElementById('copyTop').onclick=()=>{if(picked===null){toast('اختار شكل الأول من تحت أي اتجاه');return}copyPick(picked)};
+
+let sec=1*3600+24*60+36;
+setInterval(()=>{sec=Math.max(0,sec-1);const s=[sec/3600,sec%3600/60,sec%60].map(v=>String(Math.floor(v)).padStart(2,'0')).join(':');
+ document.querySelectorAll('.cd').forEach(e=>e.textContent=s)},1000);
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('show')}),{threshold:.08});
+document.querySelectorAll('.card').forEach(c=>io.observe(c));
+</script>
+</body>
+</html>
