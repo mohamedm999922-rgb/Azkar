@@ -1,6 +1,6 @@
 {
-  "apkUrl": "https://muse.ai/files/1386771921194074/1047992171004992/xe3y02rtn4m300jxcwnubod1/azkar-arm64-v1.0.18.apk",
-  "latestVersion": "1.0.18",
-  "notes": "إعداد تذكير ناقص ما بقاش يوقّف كل التنبيهات والأذان بصمت، وسجل اليوم الفاسد ما بقاش يوقّع التسبيح والإحصائيات.",
-  "versionCode": 19
+  "apkUrl": "https://muse.ai/files/1386771921194074/1571497084817321/o9czuzu4tu3bhra8fsg2jcz2/azkar-arm64-v1.0.19.apk",
+  "latestVersion": "1.0.19",
+  "notes": "رابط تحديث مزيف من ملف مستورد ما بقاش يظهر ولا يفتح، وصلاحيات مشاركة الملفات اتقيدت.",
+  "versionCode": 20
 }
