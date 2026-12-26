@@ -1,6 +1,6 @@
 {
-  "apkUrl": "https://muse.ai/files/1386771921194074/1173518265598642/tdsm3yts7j0tvgkbtd1eaozi/azkar-arm64-v1.0.15.apk",
-  "latestVersion": "1.0.15",
-  "notes": "تقليب صفحات المصحف وحفظ موضع الاستماع بقوا من غير إعادة بناء البرنامج كله، فالحركة أخف.",
-  "versionCode": 16
+  "apkUrl": "https://muse.ai/files/1386771921194074/1231173249428364/a4hb0g6qjs136b0waw6jhd30/azkar-arm64-v1.0.16.apk",
+  "latestVersion": "1.0.16",
+  "notes": "اتصلح تقدم الأذكار اللي كان بيتصفّر عند قفل البرنامج وفتحه في نفس اليوم.",
+  "versionCode": 17
 }
