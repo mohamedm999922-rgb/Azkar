@@ -1,0 +1,2671 @@
+{
+ "book": "حصن المسلم",
+ "voice": "Algieba",
+ "format": "ogg (vorbis, 24kHz mono, q0)",
+ "count": 266,
+ "total_duration_sec": 4039.2,
+ "generated": "2026-12-30",
+ "items": [
+  {
+   "id": "h001_01",
+   "chapter": "أذكار الاستيقاظ من النوم",
+   "chapter_title": null,
+   "n": 1,
+   "file": "h001_01.ogg",
+   "duration": 6.65,
+   "bytes": 31035,
+   "chars": 84
+  },
+  {
+   "id": "h001_02",
+   "chapter": "أذكار الاستيقاظ من النوم",
+   "chapter_title": null,
+   "n": 2,
+   "file": "h001_02.ogg",
+   "duration": 23.29,
+   "bytes": 95326,
+   "chars": 295
+  },
+  {
+   "id": "h001_03",
+   "chapter": "أذكار الاستيقاظ من النوم",
+   "chapter_title": null,
+   "n": 3,
+   "file": "h001_03.ogg",
+   "duration": 8.94,
+   "bytes": 39565,
+   "chars": 99
+  },
+  {
+   "id": "h001_04",
+   "chapter": "أذكار الاستيقاظ من النوم",
+   "chapter_title": null,
+   "n": 4,
+   "file": "h001_04.ogg",
+   "duration": 135.93,
+   "bytes": 545769,
+   "chars": 1772
+  },
+  {
+   "id": "h002_01",
+   "chapter": "دعاء ُلبْس الثوب",
+   "chapter_title": null,
+   "n": 5,
+   "file": "h002_01.ogg",
+   "duration": 7.6,
+   "bytes": 34350,
+   "chars": 109
+  },
+  {
+   "id": "h003_01",
+   "chapter": "دعاء ُلبْس الثوب الجديد",
+   "chapter_title": null,
+   "n": 6,
+   "file": "h003_01.ogg",
+   "duration": 12.31,
+   "bytes": 52720,
+   "chars": 154
+  },
+  {
+   "id": "h004_01",
+   "chapter": "الدعاء لمن لبس ثوبا جديدا",
+   "chapter_title": null,
+   "n": 7,
+   "file": "h004_01.ogg",
+   "duration": 2.85,
+   "bytes": 15107,
+   "chars": 37
+  },
+  {
+   "id": "h004_02",
+   "chapter": "الدعاء لمن لبس ثوبا جديدا",
+   "chapter_title": null,
+   "n": 8,
+   "file": "h004_02.ogg",
+   "duration": 5.21,
+   "bytes": 24342,
+   "chars": 52
+  },
+  {
+   "id": "h005_01",
+   "chapter": "ما يقول إذا وضع ثوبه",
+   "chapter_title": null,
+   "n": 9,
+   "file": "h005_01.ogg",
+   "duration": 1.13,
+   "bytes": 8170,
+   "chars": 17
+  },
+  {
+   "id": "h006_01",
+   "chapter": "دعاء دخول الخلاء",
+   "chapter_title": null,
+   "n": 10,
+   "file": "h006_01.ogg",
+   "duration": 4.57,
+   "bytes": 22577,
+   "chars": 62
+  },
+  {
+   "id": "h007_01",
+   "chapter": "دعاء الخروج من الخلاء",
+   "chapter_title": null,
+   "n": 11,
+   "file": "h007_01.ogg",
+   "duration": 1.63,
+   "bytes": 10073,
+   "chars": 14
+  },
+  {
+   "id": "h008_01",
+   "chapter": "الذكر قبل الوضوء",
+   "chapter_title": null,
+   "n": 12,
+   "file": "h008_01.ogg",
+   "duration": 0.95,
+   "bytes": 7432,
+   "chars": 17
+  },
+  {
+   "id": "h009_01",
+   "chapter": "الذكر بعد الفراغ من الوضوء",
+   "chapter_title": null,
+   "n": 13,
+   "file": "h009_01.ogg",
+   "duration": 9.07,
+   "bytes": 40351,
+   "chars": 119
+  },
+  {
+   "id": "h009_02",
+   "chapter": "الذكر بعد الفراغ من الوضوء",
+   "chapter_title": null,
+   "n": 14,
+   "file": "h009_02.ogg",
+   "duration": 5.53,
+   "bytes": 25649,
+   "chars": 79
+  },
+  {
+   "id": "h009_03",
+   "chapter": "الذكر بعد الفراغ من الوضوء",
+   "chapter_title": null,
+   "n": 15,
+   "file": "h009_03.ogg",
+   "duration": 8.27,
+   "bytes": 37270,
+   "chars": 111
+  },
+  {
+   "id": "h010_01",
+   "chapter": "الذكر عند الخروج من المنزل",
+   "chapter_title": null,
+   "n": 16,
+   "file": "h010_01.ogg",
+   "duration": 6.21,
+   "bytes": 28524,
+   "chars": 90
+  },
+  {
+   "id": "h010_02",
+   "chapter": "الذكر عند الخروج من المنزل",
+   "chapter_title": null,
+   "n": 17,
+   "file": "h010_02.ogg",
+   "duration": 14.62,
+   "bytes": 61295,
+   "chars": 156
+  },
+  {
+   "id": "h011_01",
+   "chapter": "الذكر عند دخول المنزل",
+   "chapter_title": null,
+   "n": 18,
+   "file": "h011_01.ogg",
+   "duration": 9.74,
+   "bytes": 42826,
+   "chars": 128
+  },
+  {
+   "id": "h012_01",
+   "chapter": "دعاء الذهاب إلى المسجد",
+   "chapter_title": null,
+   "n": 19,
+   "file": "h012_01.ogg",
+   "duration": 47.87,
+   "bytes": 191678,
+   "chars": 511
+  },
+  {
+   "id": "h013_01",
+   "chapter": "دعاء دخول المسجد",
+   "chapter_title": null,
+   "n": 20,
+   "file": "h013_01.ogg",
+   "duration": 17.42,
+   "bytes": 72594,
+   "chars": 207
+  },
+  {
+   "id": "h014_01",
+   "chapter": "دعاء الخروج من المسجد",
+   "chapter_title": null,
+   "n": 21,
+   "file": "h014_01.ogg",
+   "duration": 15.65,
+   "bytes": 66999,
+   "chars": 207
+  },
+  {
+   "id": "h015_01",
+   "chapter": "أذكار الآذان",
+   "chapter_title": null,
+   "n": 22,
+   "file": "h015_01.ogg",
+   "duration": 13.15,
+   "bytes": 55323,
+   "chars": 158
+  },
+  {
+   "id": "h015_02",
+   "chapter": "أذكار الآذان",
+   "chapter_title": null,
+   "n": 23,
+   "file": "h015_02.ogg",
+   "duration": 20.56,
+   "bytes": 85842,
+   "chars": 253
+  },
+  {
+   "id": "h015_03",
+   "chapter": "أذكار الآذان",
+   "chapter_title": null,
+   "n": 24,
+   "file": "h015_03.ogg",
+   "duration": 7.93,
+   "bytes": 36255,
+   "chars": 94
+  },
+  {
+   "id": "h015_04",
+   "chapter": "أذكار الآذان",
+   "chapter_title": null,
+   "n": 25,
+   "file": "h015_04.ogg",
+   "duration": 14.94,
+   "bytes": 63356,
+   "chars": 186
+  },
+  {
+   "id": "h015_05",
+   "chapter": "أذكار الآذان",
+   "chapter_title": null,
+   "n": 26,
+   "file": "h015_05.ogg",
+   "duration": 7.93,
+   "bytes": 36035,
+   "chars": 96
+  },
+  {
+   "id": "h016_01",
+   "chapter": "دعاء الاستفتاح",
+   "chapter_title": null,
+   "n": 27,
+   "file": "h016_01.ogg",
+   "duration": 21.75,
+   "bytes": 90218,
+   "chars": 262
+  },
+  {
+   "id": "h016_02",
+   "chapter": "دعاء الاستفتاح",
+   "chapter_title": null,
+   "n": 28,
+   "file": "h016_02.ogg",
+   "duration": 11.03,
+   "bytes": 46728,
+   "chars": 102
+  },
+  {
+   "id": "h016_03",
+   "chapter": "دعاء الاستفتاح",
+   "chapter_title": null,
+   "n": 29,
+   "file": "h016_03.ogg",
+   "duration": 66.81,
+   "bytes": 272989,
+   "chars": 787
+  },
+  {
+   "id": "h016_04",
+   "chapter": "دعاء الاستفتاح",
+   "chapter_title": null,
+   "n": 30,
+   "file": "h016_04.ogg",
+   "duration": 25.78,
+   "bytes": 108462,
+   "chars": 311
+  },
+  {
+   "id": "h016_05",
+   "chapter": "دعاء الاستفتاح",
+   "chapter_title": null,
+   "n": 31,
+   "file": "h016_05.ogg",
+   "duration": 29.59,
+   "bytes": 121079,
+   "chars": 300
+  },
+  {
+   "id": "h016_06",
+   "chapter": "دعاء الاستفتاح",
+   "chapter_title": null,
+   "n": 32,
+   "file": "h016_06.ogg",
+   "duration": 12.09,
+   "bytes": 51589,
+   "chars": 159
+  },
+  {
+   "id": "h017_01",
+   "chapter": "دعاء الركوع",
+   "chapter_title": null,
+   "n": 33,
+   "file": "h017_01.ogg",
+   "duration": 4.91,
+   "bytes": 23175,
+   "chars": 46
+  },
+  {
+   "id": "h017_02",
+   "chapter": "دعاء الركوع",
+   "chapter_title": null,
+   "n": 34,
+   "file": "h017_02.ogg",
+   "duration": 6.23,
+   "bytes": 28324,
+   "chars": 73
+  },
+  {
+   "id": "h017_03",
+   "chapter": "دعاء الركوع",
+   "chapter_title": null,
+   "n": 35,
+   "file": "h017_03.ogg",
+   "duration": 5.74,
+   "bytes": 26291,
+   "chars": 56
+  },
+  {
+   "id": "h017_04",
+   "chapter": "دعاء الركوع",
+   "chapter_title": null,
+   "n": 36,
+   "file": "h017_04.ogg",
+   "duration": 14.25,
+   "bytes": 60030,
+   "chars": 134
+  },
+  {
+   "id": "h017_05",
+   "chapter": "دعاء الركوع",
+   "chapter_title": null,
+   "n": 37,
+   "file": "h017_05.ogg",
+   "duration": 7.69,
+   "bytes": 33930,
+   "chars": 80
+  },
+  {
+   "id": "h018_01",
+   "chapter": "دعاء الرفع من الركوع",
+   "chapter_title": null,
+   "n": 38,
+   "file": "h018_01.ogg",
+   "duration": 2.58,
+   "bytes": 14308,
+   "chars": 35
+  },
+  {
+   "id": "h018_02",
+   "chapter": "دعاء الرفع من الركوع",
+   "chapter_title": null,
+   "n": 39,
+   "file": "h018_02.ogg",
+   "duration": 7.35,
+   "bytes": 33346,
+   "chars": 72
+  },
+  {
+   "id": "h018_03",
+   "chapter": "دعاء الرفع من الركوع",
+   "chapter_title": null,
+   "n": 40,
+   "file": "h018_03.ogg",
+   "duration": 26.91,
+   "bytes": 109929,
+   "chars": 297
+  },
+  {
+   "id": "h019_01",
+   "chapter": "دعاء السجود",
+   "chapter_title": null,
+   "n": 41,
+   "file": "h019_01.ogg",
+   "duration": 4.51,
+   "bytes": 21729,
+   "chars": 45
+  },
+  {
+   "id": "h019_02",
+   "chapter": "دعاء السجود",
+   "chapter_title": null,
+   "n": 42,
+   "file": "h019_02.ogg",
+   "duration": 6.17,
+   "bytes": 28171,
+   "chars": 73
+  },
+  {
+   "id": "h019_03",
+   "chapter": "دعاء السجود",
+   "chapter_title": null,
+   "n": 43,
+   "file": "h019_03.ogg",
+   "duration": 5.42,
+   "bytes": 25001,
+   "chars": 54
+  },
+  {
+   "id": "h019_04",
+   "chapter": "دعاء السجود",
+   "chapter_title": null,
+   "n": 44,
+   "file": "h019_04.ogg",
+   "duration": 18.23,
+   "bytes": 76104,
+   "chars": 180
+  },
+  {
+   "id": "h019_05",
+   "chapter": "دعاء السجود",
+   "chapter_title": null,
+   "n": 45,
+   "file": "h019_05.ogg",
+   "duration": 6.92,
+   "bytes": 31312,
+   "chars": 80
+  },
+  {
+   "id": "h019_06",
+   "chapter": "دعاء السجود",
+   "chapter_title": null,
+   "n": 46,
+   "file": "h019_06.ogg",
+   "duration": 10.17,
+   "bytes": 43327,
+   "chars": 113
+  },
+  {
+   "id": "h019_07",
+   "chapter": "دعاء السجود",
+   "chapter_title": null,
+   "n": 47,
+   "file": "h019_07.ogg",
+   "duration": 15.37,
+   "bytes": 66305,
+   "chars": 181
+  },
+  {
+   "id": "h020_01",
+   "chapter": "دعاء الجلسة بين السجدتين",
+   "chapter_title": null,
+   "n": 48,
+   "file": "h020_01.ogg",
+   "duration": 3.2,
+   "bytes": 16306,
+   "chars": 41
+  },
+  {
+   "id": "h020_02",
+   "chapter": "دعاء الجلسة بين السجدتين",
+   "chapter_title": null,
+   "n": 49,
+   "file": "h020_02.ogg",
+   "duration": 11.14,
+   "bytes": 45984,
+   "chars": 107
+  },
+  {
+   "id": "h021_01",
+   "chapter": "دعاء سجود التلاوة",
+   "chapter_title": null,
+   "n": 50,
+   "file": "h021_01.ogg",
+   "duration": 10.67,
+   "bytes": 47070,
+   "chars": 133
+  },
+  {
+   "id": "h021_02",
+   "chapter": "دعاء سجود التلاوة",
+   "chapter_title": null,
+   "n": 51,
+   "file": "h021_02.ogg",
+   "duration": 16.15,
+   "bytes": 68805,
+   "chars": 180
+  },
+  {
+   "id": "h022_01",
+   "chapter": "التشهد",
+   "chapter_title": null,
+   "n": 52,
+   "file": "h022_01.ogg",
+   "duration": 22.08,
+   "bytes": 93054,
+   "chars": 280
+  },
+  {
+   "id": "h023_01",
+   "chapter": "الصلاة على النبي بعد التشهد",
+   "chapter_title": null,
+   "n": 53,
+   "file": "h023_01.ogg",
+   "duration": 21.93,
+   "bytes": 92867,
+   "chars": 290
+  },
+  {
+   "id": "h023_02",
+   "chapter": "الصلاة على النبي بعد التشهد",
+   "chapter_title": null,
+   "n": 54,
+   "file": "h023_02.ogg",
+   "duration": 17.45,
+   "bytes": 75263,
+   "chars": 238
+  },
+  {
+   "id": "h024_01",
+   "chapter": "الدعاء بعد التشهد الأخير قبل السلام",
+   "chapter_title": null,
+   "n": 55,
+   "file": "h024_01.ogg",
+   "duration": 12.55,
+   "bytes": 55357,
+   "chars": 173
+  },
+  {
+   "id": "h024_02",
+   "chapter": "الدعاء بعد التشهد الأخير قبل السلام",
+   "chapter_title": null,
+   "n": 56,
+   "file": "h024_02.ogg",
+   "duration": 17.88,
+   "bytes": 75800,
+   "chars": 224
+  },
+  {
+   "id": "h024_03",
+   "chapter": "الدعاء بعد التشهد الأخير قبل السلام",
+   "chapter_title": null,
+   "n": 57,
+   "file": "h024_03.ogg",
+   "duration": 14.18,
+   "bytes": 60720,
+   "chars": 184
+  },
+  {
+   "id": "h024_04",
+   "chapter": "الدعاء بعد التشهد الأخير قبل السلام",
+   "chapter_title": null,
+   "n": 58,
+   "file": "h024_04.ogg",
+   "duration": 22.34,
+   "bytes": 89694,
+   "chars": 216
+  },
+  {
+   "id": "h024_05",
+   "chapter": "الدعاء بعد التشهد الأخير قبل السلام",
+   "chapter_title": null,
+   "n": 59,
+   "file": "h024_05.ogg",
+   "duration": 5.46,
+   "bytes": 25810,
+   "chars": 72
+  },
+  {
+   "id": "h024_06",
+   "chapter": "الدعاء بعد التشهد الأخير قبل السلام",
+   "chapter_title": null,
+   "n": 60,
+   "file": "h024_06.ogg",
+   "duration": 15.18,
+   "bytes": 64276,
+   "chars": 200
+  },
+  {
+   "id": "h024_07",
+   "chapter": "الدعاء بعد التشهد الأخير قبل السلام",
+   "chapter_title": null,
+   "n": 61,
+   "file": "h024_07.ogg",
+   "duration": 5.68,
+   "bytes": 26595,
+   "chars": 73
+  },
+  {
+   "id": "h024_08",
+   "chapter": "الدعاء بعد التشهد الأخير قبل السلام",
+   "chapter_title": null,
+   "n": 62,
+   "file": "h024_08.ogg",
+   "duration": 43.95,
+   "bytes": 184482,
+   "chars": 716
+  },
+  {
+   "id": "h024_09",
+   "chapter": "الدعاء بعد التشهد الأخير قبل السلام",
+   "chapter_title": null,
+   "n": 63,
+   "file": "h024_09.ogg",
+   "duration": 19.95,
+   "bytes": 84132,
+   "chars": 221
+  },
+  {
+   "id": "h024_10",
+   "chapter": "الدعاء بعد التشهد الأخير قبل السلام",
+   "chapter_title": null,
+   "n": 64,
+   "file": "h024_10.ogg",
+   "duration": 23.37,
+   "bytes": 97504,
+   "chars": 274
+  },
+  {
+   "id": "h024_11",
+   "chapter": "الدعاء بعد التشهد الأخير قبل السلام",
+   "chapter_title": null,
+   "n": 65,
+   "file": "h024_11.ogg",
+   "duration": 14.16,
+   "bytes": 61016,
+   "chars": 189
+  },
+  {
+   "id": "h025_01",
+   "chapter": "الأذكار بعد السلام من الصلاة",
+   "chapter_title": null,
+   "n": 66,
+   "file": "h025_01.ogg",
+   "duration": 11.98,
+   "bytes": 51013,
+   "chars": 134
+  },
+  {
+   "id": "h025_02",
+   "chapter": "الأذكار بعد السلام من الصلاة",
+   "chapter_title": null,
+   "n": 67,
+   "file": "h025_02.ogg",
+   "duration": 19.67,
+   "bytes": 82117,
+   "chars": 240
+  },
+  {
+   "id": "h025_03",
+   "chapter": "الأذكار بعد السلام من الصلاة",
+   "chapter_title": null,
+   "n": 68,
+   "file": "h025_03.ogg",
+   "duration": 31.88,
+   "bytes": 132982,
+   "chars": 369
+  },
+  {
+   "id": "h025_04",
+   "chapter": "الأذكار بعد السلام من الصلاة",
+   "chapter_title": null,
+   "n": 69,
+   "file": "h025_04.ogg",
+   "duration": 19.74,
+   "bytes": 82180,
+   "chars": 199
+  },
+  {
+   "id": "h025_05",
+   "chapter": "الأذكار بعد السلام من الصلاة",
+   "chapter_title": null,
+   "n": 70,
+   "file": "h025_05.ogg",
+   "duration": 50.23,
+   "bytes": 204341,
+   "chars": 531
+  },
+  {
+   "id": "h025_06",
+   "chapter": "الأذكار بعد السلام من الصلاة",
+   "chapter_title": null,
+   "n": 71,
+   "file": "h025_06.ogg",
+   "duration": 37.31,
+   "bytes": 150042,
+   "chars": 414
+  },
+  {
+   "id": "h025_07",
+   "chapter": "الأذكار بعد السلام من الصلاة",
+   "chapter_title": null,
+   "n": 72,
+   "file": "h025_07.ogg",
+   "duration": 15.5,
+   "bytes": 66632,
+   "chars": 194
+  },
+  {
+   "id": "h025_08",
+   "chapter": "الأذكار بعد السلام من الصلاة",
+   "chapter_title": null,
+   "n": 73,
+   "file": "h025_08.ogg",
+   "duration": 9.96,
+   "bytes": 43513,
+   "chars": 131
+  },
+  {
+   "id": "h026_01",
+   "chapter": "دعاء صلاة الاستخارة",
+   "chapter_title": null,
+   "n": 74,
+   "file": "h026_01.ogg",
+   "duration": 82.64,
+   "bytes": 336229,
+   "chars": 1179
+  },
+  {
+   "id": "h027_01",
+   "chapter": "أذكار الصباح والمساء",
+   "chapter_title": null,
+   "n": 75,
+   "file": "h027_01.ogg",
+   "duration": 40.95,
+   "bytes": 163928,
+   "chars": 440
+  },
+  {
+   "id": "h027_02",
+   "chapter": "أذكار الصباح والمساء",
+   "chapter_title": null,
+   "n": 76,
+   "file": "h027_02.ogg",
+   "duration": 43.5,
+   "bytes": 175952,
+   "chars": 527
+  },
+  {
+   "id": "h027_03",
+   "chapter": "أذكار الصباح والمساء",
+   "chapter_title": null,
+   "n": 77,
+   "file": "h027_03.ogg",
+   "duration": 37.55,
+   "bytes": 154792,
+   "chars": 452
+  },
+  {
+   "id": "h027_04",
+   "chapter": "أذكار الصباح والمساء",
+   "chapter_title": null,
+   "n": 78,
+   "file": "h027_04.ogg",
+   "duration": 9.3,
+   "bytes": 39793,
+   "chars": 107
+  },
+  {
+   "id": "h027_05",
+   "chapter": "أذكار الصباح والمساء",
+   "chapter_title": null,
+   "n": 79,
+   "file": "h027_05.ogg",
+   "duration": 27.45,
+   "bytes": 111640,
+   "chars": 290
+  },
+  {
+   "id": "h027_06",
+   "chapter": "أذكار الصباح والمساء",
+   "chapter_title": null,
+   "n": 80,
+   "file": "h027_06.ogg",
+   "duration": 22.14,
+   "bytes": 91273,
+   "chars": 244
+  },
+  {
+   "id": "h027_07",
+   "chapter": "أذكار الصباح والمساء",
+   "chapter_title": null,
+   "n": 81,
+   "file": "h027_07.ogg",
+   "duration": 10.74,
+   "bytes": 46663,
+   "chars": 144
+  },
+  {
+   "id": "h027_08",
+   "chapter": "أذكار الصباح والمساء",
+   "chapter_title": null,
+   "n": 82,
+   "file": "h027_08.ogg",
+   "duration": 21.79,
+   "bytes": 90760,
+   "chars": 267
+  },
+  {
+   "id": "h027_09",
+   "chapter": "أذكار الصباح والمساء",
+   "chapter_title": null,
+   "n": 83,
+   "file": "h027_09.ogg",
+   "duration": 9.09,
+   "bytes": 39841,
+   "chars": 114
+  },
+  {
+   "id": "h027_10",
+   "chapter": "أذكار الصباح والمساء",
+   "chapter_title": null,
+   "n": 84,
+   "file": "h027_10.ogg",
+   "duration": 31.21,
+   "bytes": 126803,
+   "chars": 395
+  },
+  {
+   "id": "h027_11",
+   "chapter": "أذكار الصباح والمساء",
+   "chapter_title": null,
+   "n": 85,
+   "file": "h027_11.ogg",
+   "duration": 20.53,
+   "bytes": 87263,
+   "chars": 293
+  },
+  {
+   "id": "h027_12",
+   "chapter": "أذكار الصباح والمساء",
+   "chapter_title": null,
+   "n": 86,
+   "file": "h027_12.ogg",
+   "duration": 10.04,
+   "bytes": 44414,
+   "chars": 138
+  },
+  {
+   "id": "h027_13",
+   "chapter": "أذكار الصباح والمساء",
+   "chapter_title": null,
+   "n": 87,
+   "file": "h027_13.ogg",
+   "duration": 10.26,
+   "bytes": 44047,
+   "chars": 114
+  },
+  {
+   "id": "h027_14",
+   "chapter": "أذكار الصباح والمساء",
+   "chapter_title": null,
+   "n": 88,
+   "file": "h027_14.ogg",
+   "duration": 9.79,
+   "bytes": 43467,
+   "chars": 127
+  },
+  {
+   "id": "h027_15",
+   "chapter": "أذكار الصباح والمساء",
+   "chapter_title": null,
+   "n": 89,
+   "file": "h027_15.ogg",
+   "duration": 19.87,
+   "bytes": 81609,
+   "chars": 233
+  },
+  {
+   "id": "h027_16",
+   "chapter": "أذكار الصباح والمساء",
+   "chapter_title": null,
+   "n": 90,
+   "file": "h027_16.ogg",
+   "duration": 21.98,
+   "bytes": 92399,
+   "chars": 219
+  },
+  {
+   "id": "h027_17",
+   "chapter": "أذكار الصباح والمساء",
+   "chapter_title": null,
+   "n": 91,
+   "file": "h027_17.ogg",
+   "duration": 4.29,
+   "bytes": 20494,
+   "chars": 49
+  },
+  {
+   "id": "h027_18",
+   "chapter": "أذكار الصباح والمساء",
+   "chapter_title": null,
+   "n": 92,
+   "file": "h027_18.ogg",
+   "duration": 14.34,
+   "bytes": 61764,
+   "chars": 175
+  },
+  {
+   "id": "h027_19",
+   "chapter": "أذكار الصباح والمساء",
+   "chapter_title": null,
+   "n": 93,
+   "file": "h027_19.ogg",
+   "duration": 13.19,
+   "bytes": 56959,
+   "chars": 149
+  },
+  {
+   "id": "h027_20",
+   "chapter": "أذكار الصباح والمساء",
+   "chapter_title": null,
+   "n": 94,
+   "file": "h027_20.ogg",
+   "duration": 14.1,
+   "bytes": 58881,
+   "chars": 138
+  },
+  {
+   "id": "h027_21",
+   "chapter": "أذكار الصباح والمساء",
+   "chapter_title": null,
+   "n": 95,
+   "file": "h027_21.ogg",
+   "duration": 10.87,
+   "bytes": 47283,
+   "chars": 106
+  },
+  {
+   "id": "h027_22",
+   "chapter": "أذكار الصباح والمساء",
+   "chapter_title": null,
+   "n": 96,
+   "file": "h027_22.ogg",
+   "duration": 5.11,
+   "bytes": 24170,
+   "chars": 76
+  },
+  {
+   "id": "h027_23",
+   "chapter": "أذكار الصباح والمساء",
+   "chapter_title": null,
+   "n": 97,
+   "file": "h027_23.ogg",
+   "duration": 8.2,
+   "bytes": 36904,
+   "chars": 92
+  },
+  {
+   "id": "h027_24",
+   "chapter": "أذكار الصباح والمساء",
+   "chapter_title": null,
+   "n": 98,
+   "file": "h027_24.ogg",
+   "duration": 5.8,
+   "bytes": 26910,
+   "chars": 73
+  },
+  {
+   "id": "h028_01",
+   "chapter": "أذكار النوم",
+   "chapter_title": null,
+   "n": 99,
+   "file": "h028_01.ogg",
+   "duration": 70.73,
+   "bytes": 286268,
+   "chars": 728
+  },
+  {
+   "id": "h028_02",
+   "chapter": "أذكار النوم",
+   "chapter_title": null,
+   "n": 100,
+   "file": "h028_02.ogg",
+   "duration": 35.99,
+   "bytes": 144260,
+   "chars": 404
+  },
+  {
+   "id": "h028_03",
+   "chapter": "أذكار النوم",
+   "chapter_title": null,
+   "n": 101,
+   "file": "h028_03.ogg",
+   "duration": 56.76,
+   "bytes": 235375,
+   "chars": 647
+  },
+  {
+   "id": "h028_04",
+   "chapter": "أذكار النوم",
+   "chapter_title": null,
+   "n": 102,
+   "file": "h028_04.ogg",
+   "duration": 16.98,
+   "bytes": 71467,
+   "chars": 175
+  },
+  {
+   "id": "h028_05",
+   "chapter": "أذكار النوم",
+   "chapter_title": null,
+   "n": 103,
+   "file": "h028_05.ogg",
+   "duration": 14.57,
+   "bytes": 61627,
+   "chars": 200
+  },
+  {
+   "id": "h028_06",
+   "chapter": "أذكار النوم",
+   "chapter_title": null,
+   "n": 104,
+   "file": "h028_06.ogg",
+   "duration": 4.48,
+   "bytes": 21616,
+   "chars": 57
+  },
+  {
+   "id": "h028_07",
+   "chapter": "أذكار النوم",
+   "chapter_title": null,
+   "n": 105,
+   "file": "h028_07.ogg",
+   "duration": 3.28,
+   "bytes": 16770,
+   "chars": 43
+  },
+  {
+   "id": "h028_08",
+   "chapter": "أذكار النوم",
+   "chapter_title": null,
+   "n": 106,
+   "file": "h028_08.ogg",
+   "duration": 5.61,
+   "bytes": 25463,
+   "chars": 113
+  },
+  {
+   "id": "h028_09",
+   "chapter": "أذكار النوم",
+   "chapter_title": null,
+   "n": 107,
+   "file": "h028_09.ogg",
+   "duration": 39.94,
+   "bytes": 161377,
+   "chars": 510
+  },
+  {
+   "id": "h028_10",
+   "chapter": "أذكار النوم",
+   "chapter_title": null,
+   "n": 108,
+   "file": "h028_10.ogg",
+   "duration": 10.44,
+   "bytes": 45767,
+   "chars": 124
+  },
+  {
+   "id": "h028_11",
+   "chapter": "أذكار النوم",
+   "chapter_title": null,
+   "n": 109,
+   "file": "h028_11.ogg",
+   "duration": 23.27,
+   "bytes": 97497,
+   "chars": 293
+  },
+  {
+   "id": "h028_12",
+   "chapter": "أذكار النوم",
+   "chapter_title": null,
+   "n": 110,
+   "file": "h028_12.ogg",
+   "duration": 6.97,
+   "bytes": 32416,
+   "chars": 79
+  },
+  {
+   "id": "h028_13",
+   "chapter": "أذكار النوم",
+   "chapter_title": null,
+   "n": 111,
+   "file": "h028_13.ogg",
+   "duration": 26.81,
+   "bytes": 111084,
+   "chars": 289
+  },
+  {
+   "id": "h029_01",
+   "chapter": "الدعاء إذا تقلب ليلا",
+   "chapter_title": null,
+   "n": 112,
+   "file": "h029_01.ogg",
+   "duration": 10.42,
+   "bytes": 44732,
+   "chars": 124
+  },
+  {
+   "id": "h030_01",
+   "chapter": "دعاء الفزع في النوم و من بُلِيَ بالوحشة",
+   "chapter_title": null,
+   "n": 113,
+   "file": "h030_01.ogg",
+   "duration": 11.83,
+   "bytes": 52238,
+   "chars": 140
+  },
+  {
+   "id": "h031_02",
+   "chapter": "ما يفعل من رأى الرؤيا أو الحلم",
+   "chapter_title": null,
+   "n": 115,
+   "file": "h031_02.ogg",
+   "duration": 3.36,
+   "bytes": 17204,
+   "chars": 42
+  },
+  {
+   "id": "h032_01",
+   "chapter": "دعاء قنوت الوتر",
+   "chapter_title": null,
+   "n": 116,
+   "file": "h032_01.ogg",
+   "duration": 22.28,
+   "bytes": 91949,
+   "chars": 280
+  },
+  {
+   "id": "h032_02",
+   "chapter": "دعاء قنوت الوتر",
+   "chapter_title": null,
+   "n": 117,
+   "file": "h032_02.ogg",
+   "duration": 15.36,
+   "bytes": 65869,
+   "chars": 186
+  },
+  {
+   "id": "h032_03",
+   "chapter": "دعاء قنوت الوتر",
+   "chapter_title": null,
+   "n": 118,
+   "file": "h032_03.ogg",
+   "duration": 29.88,
+   "bytes": 123747,
+   "chars": 332
+  },
+  {
+   "id": "h033_01",
+   "chapter": "الذكر عقب السلام من الوتر",
+   "chapter_title": null,
+   "n": 119,
+   "file": "h033_01.ogg",
+   "duration": 10.33,
+   "bytes": 45061,
+   "chars": 106
+  },
+  {
+   "id": "h034_01",
+   "chapter": "دعاء الهم والحزن",
+   "chapter_title": null,
+   "n": 120,
+   "file": "h034_01.ogg",
+   "duration": 40.43,
+   "bytes": 162612,
+   "chars": 417
+  },
+  {
+   "id": "h034_02",
+   "chapter": "دعاء الهم والحزن",
+   "chapter_title": null,
+   "n": 121,
+   "file": "h034_02.ogg",
+   "duration": 11.73,
+   "bytes": 50964,
+   "chars": 153
+  },
+  {
+   "id": "h035_01",
+   "chapter": "دعاء الكرب",
+   "chapter_title": null,
+   "n": 122,
+   "file": "h035_01.ogg",
+   "duration": 17.09,
+   "bytes": 70603,
+   "chars": 199
+  },
+  {
+   "id": "h035_02",
+   "chapter": "دعاء الكرب",
+   "chapter_title": null,
+   "n": 123,
+   "file": "h035_02.ogg",
+   "duration": 12.44,
+   "bytes": 52780,
+   "chars": 139
+  },
+  {
+   "id": "h035_03",
+   "chapter": "دعاء الكرب",
+   "chapter_title": null,
+   "n": 124,
+   "file": "h035_03.ogg",
+   "duration": 5.62,
+   "bytes": 26357,
+   "chars": 73
+  },
+  {
+   "id": "h035_04",
+   "chapter": "دعاء الكرب",
+   "chapter_title": null,
+   "n": 125,
+   "file": "h035_04.ogg",
+   "duration": 5.46,
+   "bytes": 25217,
+   "chars": 53
+  },
+  {
+   "id": "h036_01",
+   "chapter": "دعاء لقاء العدو و ذي السلطان",
+   "chapter_title": null,
+   "n": 126,
+   "file": "h036_01.ogg",
+   "duration": 6.31,
+   "bytes": 29130,
+   "chars": 81
+  },
+  {
+   "id": "h036_02",
+   "chapter": "دعاء لقاء العدو و ذي السلطان",
+   "chapter_title": null,
+   "n": 127,
+   "file": "h036_02.ogg",
+   "duration": 10.91,
+   "bytes": 45664,
+   "chars": 95
+  },
+  {
+   "id": "h036_03",
+   "chapter": "دعاء لقاء العدو و ذي السلطان",
+   "chapter_title": null,
+   "n": 128,
+   "file": "h036_03.ogg",
+   "duration": 2.86,
+   "bytes": 15611,
+   "chars": 41
+  },
+  {
+   "id": "h037_01",
+   "chapter": "دعاء من خاف ظلم السلطان",
+   "chapter_title": null,
+   "n": 129,
+   "file": "h037_01.ogg",
+   "duration": 23.92,
+   "bytes": 99184,
+   "chars": 262
+  },
+  {
+   "id": "h037_02",
+   "chapter": "دعاء من خاف ظلم السلطان",
+   "chapter_title": null,
+   "n": 130,
+   "file": "h037_02.ogg",
+   "duration": 36.1,
+   "bytes": 150718,
+   "chars": 470
+  },
+  {
+   "id": "h038_01",
+   "chapter": "الدعاء على العدو",
+   "chapter_title": null,
+   "n": 131,
+   "file": "h038_01.ogg",
+   "duration": 10.37,
+   "bytes": 44569,
+   "chars": 114
+  },
+  {
+   "id": "h039_01",
+   "chapter": "ما يقول من خاف قوما",
+   "chapter_title": null,
+   "n": 132,
+   "file": "h039_01.ogg",
+   "duration": 3.16,
+   "bytes": 16379,
+   "chars": 41
+  },
+  {
+   "id": "h040_01",
+   "chapter": "دعاء من أصابه وسوسة في الإيمان",
+   "chapter_title": null,
+   "n": 133,
+   "file": "h040_01.ogg",
+   "duration": 4.26,
+   "bytes": 20683,
+   "chars": 54
+  },
+  {
+   "id": "h040_02",
+   "chapter": "دعاء من أصابه وسوسة في الإيمان",
+   "chapter_title": null,
+   "n": 134,
+   "file": "h040_02.ogg",
+   "duration": 3.86,
+   "bytes": 19127,
+   "chars": 44
+  },
+  {
+   "id": "h040_03",
+   "chapter": "دعاء من أصابه وسوسة في الإيمان",
+   "chapter_title": null,
+   "n": 135,
+   "file": "h040_03.ogg",
+   "duration": 7.72,
+   "bytes": 33821,
+   "chars": 112
+  },
+  {
+   "id": "h041_01",
+   "chapter": "دعاء قضاء الدين",
+   "chapter_title": null,
+   "n": 136,
+   "file": "h041_01.ogg",
+   "duration": 6.73,
+   "bytes": 31018,
+   "chars": 91
+  },
+  {
+   "id": "h041_02",
+   "chapter": "دعاء قضاء الدين",
+   "chapter_title": null,
+   "n": 137,
+   "file": "h041_02.ogg",
+   "duration": 12.15,
+   "bytes": 51540,
+   "chars": 153
+  },
+  {
+   "id": "h042_01",
+   "chapter": "دعاء الوسوسة في الصلاة و القراءة",
+   "chapter_title": null,
+   "n": 138,
+   "file": "h042_01.ogg",
+   "duration": 6.05,
+   "bytes": 28393,
+   "chars": 86
+  },
+  {
+   "id": "h043_01",
+   "chapter": "دعاء من استصعب عليه أمر",
+   "chapter_title": null,
+   "n": 139,
+   "file": "h043_01.ogg",
+   "duration": 6.57,
+   "bytes": 30635,
+   "chars": 106
+  },
+  {
+   "id": "h044_01",
+   "chapter": "ما يقول ويفعل من أذنب ذنبا",
+   "chapter_title": null,
+   "n": 140,
+   "file": "h044_01.ogg",
+   "duration": 13.39,
+   "bytes": 57239,
+   "chars": 152
+  },
+  {
+   "id": "h045_01",
+   "chapter": "دعاء طرد الشيطان و وساوسه",
+   "chapter_title": null,
+   "n": 141,
+   "file": "h045_01.ogg",
+   "duration": 2.48,
+   "bytes": 14017,
+   "chars": 37
+  },
+  {
+   "id": "h045_02",
+   "chapter": "دعاء طرد الشيطان و وساوسه",
+   "chapter_title": null,
+   "n": 142,
+   "file": "h045_02.ogg",
+   "duration": 1.19,
+   "bytes": 8381,
+   "chars": 15
+  },
+  {
+   "id": "h045_03",
+   "chapter": "دعاء طرد الشيطان و وساوسه",
+   "chapter_title": null,
+   "n": 143,
+   "file": "h045_03.ogg",
+   "duration": 2.96,
+   "bytes": 15771,
+   "chars": 40
+  },
+  {
+   "id": "h046_01",
+   "chapter": "الدعاء حينما يقع ما لا يرضاه أو ُ غلب على أمره",
+   "chapter_title": null,
+   "n": 144,
+   "file": "h046_01.ogg",
+   "duration": 2.42,
+   "bytes": 13369,
+   "chars": 38
+  },
+  {
+   "id": "h047_01",
+   "chapter": "ﺗﻬنئة المولود له وجوابه",
+   "chapter_title": null,
+   "n": 145,
+   "file": "h047_01.ogg",
+   "duration": 21.95,
+   "bytes": 91238,
+   "chars": 282
+  },
+  {
+   "id": "h048_01",
+   "chapter": "ما يعوذ به الأولاد",
+   "chapter_title": null,
+   "n": 146,
+   "file": "h048_01.ogg",
+   "duration": 16.62,
+   "bytes": 69817,
+   "chars": 198
+  },
+  {
+   "id": "h049_01",
+   "chapter": "الدعاء للمريض في عيادته",
+   "chapter_title": null,
+   "n": 147,
+   "file": "h049_01.ogg",
+   "duration": 3.3,
+   "bytes": 16838,
+   "chars": 41
+  },
+  {
+   "id": "h049_02",
+   "chapter": "الدعاء للمريض في عيادته",
+   "chapter_title": null,
+   "n": 148,
+   "file": "h049_02.ogg",
+   "duration": 7.1,
+   "bytes": 31347,
+   "chars": 84
+  },
+  {
+   "id": "h050_01",
+   "chapter": "فضل عيادة المريض",
+   "chapter_title": null,
+   "n": 149,
+   "file": "h050_01.ogg",
+   "duration": 26.28,
+   "bytes": 111817,
+   "chars": 326
+  },
+  {
+   "id": "h051_01",
+   "chapter": "دعاء المريض الذي يئس من حياته",
+   "chapter_title": null,
+   "n": 150,
+   "file": "h051_01.ogg",
+   "duration": 5.96,
+   "bytes": 27749,
+   "chars": 80
+  },
+  {
+   "id": "h051_02",
+   "chapter": "دعاء المريض الذي يئس من حياته",
+   "chapter_title": null,
+   "n": 151,
+   "file": "h051_02.ogg",
+   "duration": 16.23,
+   "bytes": 68433,
+   "chars": 181
+  },
+  {
+   "id": "h051_03",
+   "chapter": "دعاء المريض الذي يئس من حياته",
+   "chapter_title": null,
+   "n": 152,
+   "file": "h051_03.ogg",
+   "duration": 21.61,
+   "bytes": 89530,
+   "chars": 267
+  },
+  {
+   "id": "h052_01",
+   "chapter": "تلقين المحتضر",
+   "chapter_title": null,
+   "n": 153,
+   "file": "h052_01.ogg",
+   "duration": 6.22,
+   "bytes": 28521,
+   "chars": 75
+  },
+  {
+   "id": "h053_01",
+   "chapter": "دعاء من أصيب بمصيبة",
+   "chapter_title": null,
+   "n": 154,
+   "file": "h053_01.ogg",
+   "duration": 9.13,
+   "bytes": 40323,
+   "chars": 118
+  },
+  {
+   "id": "h054_01",
+   "chapter": "الدعاء عند إغماض الميت",
+   "chapter_title": null,
+   "n": 155,
+   "file": "h054_01.ogg",
+   "duration": 20.22,
+   "bytes": 83580,
+   "chars": 229
+  },
+  {
+   "id": "h055_01",
+   "chapter": "الدعاء للميت في الصلاة عليه",
+   "chapter_title": null,
+   "n": 156,
+   "file": "h055_01.ogg",
+   "duration": 32.08,
+   "bytes": 130753,
+   "chars": 407
+  },
+  {
+   "id": "h055_02",
+   "chapter": "الدعاء للميت في الصلاة عليه",
+   "chapter_title": null,
+   "n": 157,
+   "file": "h055_02.ogg",
+   "duration": 27.43,
+   "bytes": 111908,
+   "chars": 315
+  },
+  {
+   "id": "h055_03",
+   "chapter": "الدعاء للميت في الصلاة عليه",
+   "chapter_title": null,
+   "n": 158,
+   "file": "h055_03.ogg",
+   "duration": 18.43,
+   "bytes": 77992,
+   "chars": 230
+  },
+  {
+   "id": "h055_04",
+   "chapter": "الدعاء للميت في الصلاة عليه",
+   "chapter_title": null,
+   "n": 159,
+   "file": "h055_04.ogg",
+   "duration": 15.04,
+   "bytes": 64338,
+   "chars": 187
+  },
+  {
+   "id": "h056_01",
+   "chapter": "الدعاء للفرط في الصلاة عليه",
+   "chapter_title": null,
+   "n": 160,
+   "file": "h056_01.ogg",
+   "duration": 39.13,
+   "bytes": 160017,
+   "chars": 500
+  },
+  {
+   "id": "h056_02",
+   "chapter": "الدعاء للفرط في الصلاة عليه",
+   "chapter_title": null,
+   "n": 161,
+   "file": "h056_02.ogg",
+   "duration": 5.7,
+   "bytes": 26180,
+   "chars": 61
+  },
+  {
+   "id": "h057_01",
+   "chapter": "دعاء التعزية",
+   "chapter_title": null,
+   "n": 162,
+   "file": "h057_01.ogg",
+   "duration": 18.07,
+   "bytes": 76602,
+   "chars": 220
+  },
+  {
+   "id": "h058_01",
+   "chapter": "الدعاء عند إدخال الميت القبر",
+   "chapter_title": null,
+   "n": 163,
+   "file": "h058_01.ogg",
+   "duration": 3.95,
+   "bytes": 19479,
+   "chars": 51
+  },
+  {
+   "id": "h059_01",
+   "chapter": "الدعاء بعد دفن الميت",
+   "chapter_title": null,
+   "n": 164,
+   "file": "h059_01.ogg",
+   "duration": 3.55,
+   "bytes": 17742,
+   "chars": 50
+  },
+  {
+   "id": "h060_01",
+   "chapter": "دعاء زيارة القبور",
+   "chapter_title": null,
+   "n": 165,
+   "file": "h060_01.ogg",
+   "duration": 13.19,
+   "bytes": 55837,
+   "chars": 175
+  },
+  {
+   "id": "h061_01",
+   "chapter": "دعاء الريح",
+   "chapter_title": null,
+   "n": 166,
+   "file": "h061_01.ogg",
+   "duration": 6.11,
+   "bytes": 27764,
+   "chars": 79
+  },
+  {
+   "id": "h061_02",
+   "chapter": "دعاء الريح",
+   "chapter_title": null,
+   "n": 167,
+   "file": "h061_02.ogg",
+   "duration": 15.23,
+   "bytes": 64188,
+   "chars": 173
+  },
+  {
+   "id": "h062_01",
+   "chapter": "دعاء الرعد",
+   "chapter_title": null,
+   "n": 168,
+   "file": "h062_01.ogg",
+   "duration": 6.03,
+   "bytes": 28283,
+   "chars": 84
+  },
+  {
+   "id": "h063_01",
+   "chapter": "من أدعية الاستسقاء",
+   "chapter_title": null,
+   "n": 169,
+   "file": "h063_01.ogg",
+   "duration": 10.97,
+   "bytes": 47387,
+   "chars": 106
+  },
+  {
+   "id": "h063_02",
+   "chapter": "من أدعية الاستسقاء",
+   "chapter_title": null,
+   "n": 170,
+   "file": "h063_02.ogg",
+   "duration": 6.5,
+   "bytes": 28290,
+   "chars": 69
+  },
+  {
+   "id": "h063_03",
+   "chapter": "من أدعية الاستسقاء",
+   "chapter_title": null,
+   "n": 171,
+   "file": "h063_03.ogg",
+   "duration": 8.91,
+   "bytes": 39048,
+   "chars": 99
+  },
+  {
+   "id": "h064_01",
+   "chapter": "الدعاء إذا نزل المطر",
+   "chapter_title": null,
+   "n": 172,
+   "file": "h064_01.ogg",
+   "duration": 2.51,
+   "bytes": 13839,
+   "chars": 33
+  },
+  {
+   "id": "h065_01",
+   "chapter": "الذكر بعد نزول المطر",
+   "chapter_title": null,
+   "n": 173,
+   "file": "h065_01.ogg",
+   "duration": 3.82,
+   "bytes": 18842,
+   "chars": 44
+  },
+  {
+   "id": "h066_01",
+   "chapter": "من أدعية الاستصحاء",
+   "chapter_title": null,
+   "n": 174,
+   "file": "h066_01.ogg",
+   "duration": 10.17,
+   "bytes": 44395,
+   "chars": 132
+  },
+  {
+   "id": "h067_01",
+   "chapter": "دعاء رؤية الهلال",
+   "chapter_title": null,
+   "n": 175,
+   "file": "h067_01.ogg",
+   "duration": 14.96,
+   "bytes": 64187,
+   "chars": 187
+  },
+  {
+   "id": "h068_01",
+   "chapter": "الدعاء عند إفطار الصائم",
+   "chapter_title": null,
+   "n": 176,
+   "file": "h068_01.ogg",
+   "duration": 6.93,
+   "bytes": 30682,
+   "chars": 83
+  },
+  {
+   "id": "h068_02",
+   "chapter": "الدعاء عند إفطار الصائم",
+   "chapter_title": null,
+   "n": 177,
+   "file": "h068_02.ogg",
+   "duration": 7.4,
+   "bytes": 33694,
+   "chars": 94
+  },
+  {
+   "id": "h069_01",
+   "chapter": "الدعاء قبل الطعام",
+   "chapter_title": null,
+   "n": 178,
+   "file": "h069_01.ogg",
+   "duration": 11.3,
+   "bytes": 50312,
+   "chars": 140
+  },
+  {
+   "id": "h069_02",
+   "chapter": "الدعاء قبل الطعام",
+   "chapter_title": null,
+   "n": 179,
+   "file": "h069_02.ogg",
+   "duration": 15.87,
+   "bytes": 68030,
+   "chars": 202
+  },
+  {
+   "id": "h070_01",
+   "chapter": "الدعاء عند الفراغ من الطعام",
+   "chapter_title": null,
+   "n": 180,
+   "file": "h070_01.ogg",
+   "duration": 8.48,
+   "bytes": 38111,
+   "chars": 104
+  },
+  {
+   "id": "h070_02",
+   "chapter": "الدعاء عند الفراغ من الطعام",
+   "chapter_title": null,
+   "n": 181,
+   "file": "h070_02.ogg",
+   "duration": 9.29,
+   "bytes": 40465,
+   "chars": 119
+  },
+  {
+   "id": "h071_01",
+   "chapter": "دعاء الضيف لصاحب الطعام",
+   "chapter_title": null,
+   "n": 182,
+   "file": "h071_01.ogg",
+   "duration": 5.89,
+   "bytes": 27322,
+   "chars": 81
+  },
+  {
+   "id": "h072_01",
+   "chapter": "التعريض بالدعاء لطلب الطعام أو الشراب",
+   "chapter_title": null,
+   "n": 183,
+   "file": "h072_01.ogg",
+   "duration": 4.28,
+   "bytes": 21009,
+   "chars": 64
+  },
+  {
+   "id": "h073_01",
+   "chapter": "الدعاء إذا أفطر عند أهل بيت",
+   "chapter_title": null,
+   "n": 184,
+   "file": "h073_01.ogg",
+   "duration": 7.78,
+   "bytes": 35359,
+   "chars": 110
+  },
+  {
+   "id": "h074_01",
+   "chapter": "دعاء الصائم إذا حضر الطعام ولم يفطر",
+   "chapter_title": null,
+   "n": 185,
+   "file": "h074_01.ogg",
+   "duration": 14.29,
+   "bytes": 60918,
+   "chars": 151
+  },
+  {
+   "id": "h075_01",
+   "chapter": "ما يقول الصائم إذا سابه أحد",
+   "chapter_title": null,
+   "n": 186,
+   "file": "h075_01.ogg",
+   "duration": 3.21,
+   "bytes": 16039,
+   "chars": 35
+  },
+  {
+   "id": "h076_01",
+   "chapter": "الدعاء عند رؤية باكورة الثمر",
+   "chapter_title": null,
+   "n": 187,
+   "file": "h076_01.ogg",
+   "duration": 10.9,
+   "bytes": 48204,
+   "chars": 137
+  },
+  {
+   "id": "h077_01",
+   "chapter": "دعاء العطاس",
+   "chapter_title": null,
+   "n": 188,
+   "file": "h077_01.ogg",
+   "duration": 18.14,
+   "bytes": 75463,
+   "chars": 209
+  },
+  {
+   "id": "h078_01",
+   "chapter": "ما يقال للكافر إذا عطس فحمد الله",
+   "chapter_title": null,
+   "n": 189,
+   "file": "h078_01.ogg",
+   "duration": 3.29,
+   "bytes": 16894,
+   "chars": 45
+  },
+  {
+   "id": "h079_01",
+   "chapter": "الدعاء للمتزوج",
+   "chapter_title": null,
+   "n": 190,
+   "file": "h079_01.ogg",
+   "duration": 6.91,
+   "bytes": 31053,
+   "chars": 78
+  },
+  {
+   "id": "h080_01",
+   "chapter": "دعاء المتزوج و شراء الدابة",
+   "chapter_title": null,
+   "n": 191,
+   "file": "h080_01.ogg",
+   "duration": 26.25,
+   "bytes": 109239,
+   "chars": 307
+  },
+  {
+   "id": "h081_01",
+   "chapter": "الدعاء قبل إتيان الزوجة",
+   "chapter_title": null,
+   "n": 192,
+   "file": "h081_01.ogg",
+   "duration": 6.86,
+   "bytes": 31429,
+   "chars": 95
+  },
+  {
+   "id": "h082_01",
+   "chapter": "دعاء الغضب",
+   "chapter_title": null,
+   "n": 193,
+   "file": "h082_01.ogg",
+   "duration": 3.28,
+   "bytes": 17082,
+   "chars": 51
+  },
+  {
+   "id": "h083_01",
+   "chapter": "دعاء من رأى مبتلى",
+   "chapter_title": null,
+   "n": 194,
+   "file": "h083_01.ogg",
+   "duration": 8.14,
+   "bytes": 37748,
+   "chars": 117
+  },
+  {
+   "id": "h084_01",
+   "chapter": "ما يقال في اﻟﻤﺠلس",
+   "chapter_title": null,
+   "n": 195,
+   "file": "h084_01.ogg",
+   "duration": 21.16,
+   "bytes": 88481,
+   "chars": 236
+  },
+  {
+   "id": "h085_01",
+   "chapter": "كفارة اﻟﻤﺠلس",
+   "chapter_title": null,
+   "n": 196,
+   "file": "h085_01.ogg",
+   "duration": 8.51,
+   "bytes": 37996,
+   "chars": 115
+  },
+  {
+   "id": "h086_01",
+   "chapter": "الدعاء لمن قال غفر الله لك",
+   "chapter_title": null,
+   "n": 197,
+   "file": "h086_01.ogg",
+   "duration": 0.93,
+   "bytes": 7436,
+   "chars": 11
+  },
+  {
+   "id": "h087_01",
+   "chapter": "الدعاء لمن صنع إليك معروفا",
+   "chapter_title": null,
+   "n": 198,
+   "file": "h087_01.ogg",
+   "duration": 1.54,
+   "bytes": 9908,
+   "chars": 28
+  },
+  {
+   "id": "h088_01",
+   "chapter": "ما يعصم الله به من الدجال",
+   "chapter_title": null,
+   "n": 199,
+   "file": "h088_01.ogg",
+   "duration": 13.13,
+   "bytes": 57593,
+   "chars": 181
+  },
+  {
+   "id": "h089_01",
+   "chapter": "الدعاء لمن قال إني أحبك في الله",
+   "chapter_title": null,
+   "n": 200,
+   "file": "h089_01.ogg",
+   "duration": 3.02,
+   "bytes": 16004,
+   "chars": 41
+  },
+  {
+   "id": "h090_01",
+   "chapter": "الدعاء لمن عرض عليك ماله",
+   "chapter_title": null,
+   "n": 201,
+   "file": "h090_01.ogg",
+   "duration": 3.73,
+   "bytes": 18721,
+   "chars": 48
+  },
+  {
+   "id": "h091_01",
+   "chapter": "الدعاء لمن أقرض عند القضاء",
+   "chapter_title": null,
+   "n": 202,
+   "file": "h091_01.ogg",
+   "duration": 7.46,
+   "bytes": 34501,
+   "chars": 97
+  },
+  {
+   "id": "h092_01",
+   "chapter": "دعاء الخوف من الشرك",
+   "chapter_title": null,
+   "n": 203,
+   "file": "h092_01.ogg",
+   "duration": 7.74,
+   "bytes": 34871,
+   "chars": 108
+  },
+  {
+   "id": "h093_01",
+   "chapter": "الدعاء لمن قال بارك الله فيك",
+   "chapter_title": null,
+   "n": 204,
+   "file": "h093_01.ogg",
+   "duration": 1.69,
+   "bytes": 10451,
+   "chars": 28
+  },
+  {
+   "id": "h094_01",
+   "chapter": "دعاء كراهية الطيرة",
+   "chapter_title": null,
+   "n": 205,
+   "file": "h094_01.ogg",
+   "duration": 7.97,
+   "bytes": 35218,
+   "chars": 95
+  },
+  {
+   "id": "h095_01",
+   "chapter": "دعاء الركوب",
+   "chapter_title": null,
+   "n": 206,
+   "file": "h095_01.ogg",
+   "duration": 32.43,
+   "bytes": 131232,
+   "chars": 371
+  },
+  {
+   "id": "h096_01",
+   "chapter": "دعاء السفر",
+   "chapter_title": null,
+   "n": 207,
+   "file": "h096_01.ogg",
+   "duration": 54.77,
+   "bytes": 222201,
+   "chars": 638
+  },
+  {
+   "id": "h097_01",
+   "chapter": "دعاء دخول القرية أو البلدة",
+   "chapter_title": null,
+   "n": 208,
+   "file": "h097_01.ogg",
+   "duration": 28.37,
+   "bytes": 115692,
+   "chars": 331
+  },
+  {
+   "id": "h098_01",
+   "chapter": "دعاء دخول السوق",
+   "chapter_title": null,
+   "n": 209,
+   "file": "h098_01.ogg",
+   "duration": 15.59,
+   "bytes": 66855,
+   "chars": 190
+  },
+  {
+   "id": "h099_01",
+   "chapter": "الدعاء إذا تعس المركوب",
+   "chapter_title": null,
+   "n": 210,
+   "file": "h099_01.ogg",
+   "duration": 0.95,
+   "bytes": 7492,
+   "chars": 19
+  },
+  {
+   "id": "h100_01",
+   "chapter": "دعاء المسافر للمقيم",
+   "chapter_title": null,
+   "n": 211,
+   "file": "h100_01.ogg",
+   "duration": 4.11,
+   "bytes": 20509,
+   "chars": 61
+  },
+  {
+   "id": "h101_01",
+   "chapter": "دعاء المقيم للمسافر",
+   "chapter_title": null,
+   "n": 212,
+   "file": "h101_01.ogg",
+   "duration": 6.5,
+   "bytes": 30181,
+   "chars": 72
+  },
+  {
+   "id": "h101_02",
+   "chapter": "دعاء المقيم للمسافر",
+   "chapter_title": null,
+   "n": 213,
+   "file": "h101_02.ogg",
+   "duration": 7.43,
+   "bytes": 32791,
+   "chars": 94
+  },
+  {
+   "id": "h102_01",
+   "chapter": "التكبير و التسبيح في سير السفر",
+   "chapter_title": null,
+   "n": 214,
+   "file": "h102_01.ogg",
+   "duration": 8.74,
+   "bytes": 38390,
+   "chars": 96
+  },
+  {
+   "id": "h103_01",
+   "chapter": "دعاء المسافر إذا أسحر",
+   "chapter_title": null,
+   "n": 215,
+   "file": "h103_01.ogg",
+   "duration": 12.6,
+   "bytes": 54319,
+   "chars": 143
+  },
+  {
+   "id": "h104_01",
+   "chapter": "الدعاء إذا نزل مترلا في سفر أو غيره",
+   "chapter_title": null,
+   "n": 216,
+   "file": "h104_01.ogg",
+   "duration": 5.21,
+   "bytes": 24695,
+   "chars": 67
+  },
+  {
+   "id": "h105_01",
+   "chapter": "ذكر الرجوع من السفر",
+   "chapter_title": null,
+   "n": 217,
+   "file": "h105_01.ogg",
+   "duration": 27.74,
+   "bytes": 115109,
+   "chars": 321
+  },
+  {
+   "id": "h106_01",
+   "chapter": "ما يقول من أتاه أمر يسره أو يكرهه",
+   "chapter_title": null,
+   "n": 218,
+   "file": "h106_01.ogg",
+   "duration": 19.16,
+   "bytes": 80178,
+   "chars": 226
+  },
+  {
+   "id": "h107_01",
+   "chapter": "فضل الصلاة على النبي صلى الله عليه و سلم",
+   "chapter_title": null,
+   "n": 219,
+   "file": "h107_01.ogg",
+   "duration": 8.73,
+   "bytes": 39145,
+   "chars": 107
+  },
+  {
+   "id": "h107_02",
+   "chapter": "فضل الصلاة على النبي صلى الله عليه و سلم",
+   "chapter_title": null,
+   "n": 220,
+   "file": "h107_02.ogg",
+   "duration": 11.94,
+   "bytes": 51415,
+   "chars": 128
+  },
+  {
+   "id": "h107_03",
+   "chapter": "فضل الصلاة على النبي صلى الله عليه و سلم",
+   "chapter_title": null,
+   "n": 221,
+   "file": "h107_03.ogg",
+   "duration": 7.66,
+   "bytes": 34491,
+   "chars": 89
+  },
+  {
+   "id": "h107_04",
+   "chapter": "فضل الصلاة على النبي صلى الله عليه و سلم",
+   "chapter_title": null,
+   "n": 222,
+   "file": "h107_04.ogg",
+   "duration": 9.61,
+   "bytes": 42355,
+   "chars": 122
+  },
+  {
+   "id": "h107_05",
+   "chapter": "فضل الصلاة على النبي صلى الله عليه و سلم",
+   "chapter_title": null,
+   "n": 223,
+   "file": "h107_05.ogg",
+   "duration": 12.81,
+   "bytes": 54917,
+   "chars": 138
+  },
+  {
+   "id": "h108_01",
+   "chapter": "إفشاء السلام",
+   "chapter_title": null,
+   "n": 224,
+   "file": "h108_01.ogg",
+   "duration": 18.26,
+   "bytes": 76040,
+   "chars": 224
+  },
+  {
+   "id": "h108_02",
+   "chapter": "إفشاء السلام",
+   "chapter_title": null,
+   "n": 225,
+   "file": "h108_02.ogg",
+   "duration": 12.33,
+   "bytes": 53730,
+   "chars": 149
+  },
+  {
+   "id": "h108_03",
+   "chapter": "إفشاء السلام",
+   "chapter_title": null,
+   "n": 226,
+   "file": "h108_03.ogg",
+   "duration": 17.94,
+   "bytes": 76614,
+   "chars": 229
+  },
+  {
+   "id": "h109_01",
+   "chapter": "كيف يرد السلام على الكافر إذا سلم",
+   "chapter_title": null,
+   "n": 227,
+   "file": "h109_01.ogg",
+   "duration": 6.36,
+   "bytes": 28512,
+   "chars": 70
+  },
+  {
+   "id": "h110_01",
+   "chapter": "الدُّعاءُ عِنْدَ سَمَاعِ صِياحِ الدِّيكِ ونَهِيقِ الْحِمَارِ",
+   "chapter_title": null,
+   "n": 228,
+   "file": "h110_01.ogg",
+   "duration": 17.51,
+   "bytes": 74192,
+   "chars": 209
+  },
+  {
+   "id": "h111_01",
+   "chapter": "دعاء نباح الكلاب بالليل",
+   "chapter_title": null,
+   "n": 229,
+   "file": "h111_01.ogg",
+   "duration": 11.77,
+   "bytes": 50917,
+   "chars": 147
+  },
+  {
+   "id": "h112_01",
+   "chapter": "الدعاء لمن سببته",
+   "chapter_title": null,
+   "n": 230,
+   "file": "h112_01.ogg",
+   "duration": 10.05,
+   "bytes": 44530,
+   "chars": 143
+  },
+  {
+   "id": "h113_01",
+   "chapter": "ما يقول المسلم إذا مدح المسلم",
+   "chapter_title": null,
+   "n": 231,
+   "file": "h113_01.ogg",
+   "duration": 21.78,
+   "bytes": 89547,
+   "chars": 240
+  },
+  {
+   "id": "h114_01",
+   "chapter": "ما يقول المسلم إذا زكي",
+   "chapter_title": null,
+   "n": 232,
+   "file": "h114_01.ogg",
+   "duration": 7.0,
+   "bytes": 31294,
+   "chars": 86
+  },
+  {
+   "id": "h115_01",
+   "chapter": "كيف يلبي المحرم في الحج أو العمرة ؟",
+   "chapter_title": null,
+   "n": 233,
+   "file": "h115_01.ogg",
+   "duration": 13.7,
+   "bytes": 58770,
+   "chars": 141
+  },
+  {
+   "id": "h116_01",
+   "chapter": "التكبير إذا أتى الركن الأسود",
+   "chapter_title": null,
+   "n": 234,
+   "file": "h116_01.ogg",
+   "duration": 11.21,
+   "bytes": 49178,
+   "chars": 135
+  },
+  {
+   "id": "h117_01",
+   "chapter": "الدعاء بين الركن اليماني والحجر الأسود",
+   "chapter_title": null,
+   "n": 235,
+   "file": "h117_01.ogg",
+   "duration": 8.84,
+   "bytes": 38795,
+   "chars": 95
+  },
+  {
+   "id": "h118_01",
+   "chapter": "دعاء الوقوف على الصفا والمروة",
+   "chapter_title": null,
+   "n": 236,
+   "file": "h118_01.ogg",
+   "duration": 54.36,
+   "bytes": 220876,
+   "chars": 652
+  },
+  {
+   "id": "h119_01",
+   "chapter": "الدعاء يوم عرفة",
+   "chapter_title": null,
+   "n": 237,
+   "file": "h119_01.ogg",
+   "duration": 22.7,
+   "bytes": 94163,
+   "chars": 258
+  },
+  {
+   "id": "h120_01",
+   "chapter": "الذكر عند المشعر الحرام",
+   "chapter_title": null,
+   "n": 238,
+   "file": "h120_01.ogg",
+   "duration": 18.9,
+   "bytes": 79275,
+   "chars": 248
+  },
+  {
+   "id": "h121_01",
+   "chapter": "التكبير عند رمي الجمار مع كل حصاة",
+   "chapter_title": null,
+   "n": 239,
+   "file": "h121_01.ogg",
+   "duration": 23.1,
+   "bytes": 98776,
+   "chars": 302
+  },
+  {
+   "id": "h122_01",
+   "chapter": "دعاء التعجب والأمر السار",
+   "chapter_title": null,
+   "n": 240,
+   "file": "h122_01.ogg",
+   "duration": 1.64,
+   "bytes": 10241,
+   "chars": 23
+  },
+  {
+   "id": "h122_02",
+   "chapter": "دعاء التعجب والأمر السار",
+   "chapter_title": null,
+   "n": 241,
+   "file": "h122_02.ogg",
+   "duration": 1.91,
+   "bytes": 11215,
+   "chars": 22
+  },
+  {
+   "id": "h123_01",
+   "chapter": "ما يفعل من أتاه أمر يسره",
+   "chapter_title": null,
+   "n": 242,
+   "file": "h123_01.ogg",
+   "duration": 11.31,
+   "bytes": 49593,
+   "chars": 140
+  },
+  {
+   "id": "h124_01",
+   "chapter": "ما يقول من أحس وجعا في جسده",
+   "chapter_title": null,
+   "n": 243,
+   "file": "h124_01.ogg",
+   "duration": 15.23,
+   "bytes": 65543,
+   "chars": 176
+  },
+  {
+   "id": "h125_01",
+   "chapter": "دعاء من خشي أن يصيب شيئا بعينه",
+   "chapter_title": null,
+   "n": 244,
+   "file": "h125_01.ogg",
+   "duration": 8.81,
+   "bytes": 38977,
+   "chars": 117
+  },
+  {
+   "id": "h126_01",
+   "chapter": "ما يقال عند الفزع",
+   "chapter_title": null,
+   "n": 245,
+   "file": "h126_01.ogg",
+   "duration": 2.15,
+   "bytes": 12339,
+   "chars": 31
+  },
+  {
+   "id": "h127_01",
+   "chapter": "ما يقول عند الذبح أو النحر",
+   "chapter_title": null,
+   "n": 246,
+   "file": "h127_01.ogg",
+   "duration": 5.44,
+   "bytes": 24732,
+   "chars": 66
+  },
+  {
+   "id": "h128_01",
+   "chapter": "ما يقول لرد كيد مردة الشياطين",
+   "chapter_title": null,
+   "n": 247,
+   "file": "h128_01.ogg",
+   "duration": 36.47,
+   "bytes": 149870,
+   "chars": 402
+  },
+  {
+   "id": "h129_01",
+   "chapter": "الاستغفار و التوبة",
+   "chapter_title": null,
+   "n": 248,
+   "file": "h129_01.ogg",
+   "duration": 10.79,
+   "bytes": 46713,
+   "chars": 149
+  },
+  {
+   "id": "h129_02",
+   "chapter": "الاستغفار و التوبة",
+   "chapter_title": null,
+   "n": 249,
+   "file": "h129_02.ogg",
+   "duration": 11.32,
+   "bytes": 49144,
+   "chars": 132
+  },
+  {
+   "id": "h129_03",
+   "chapter": "الاستغفار و التوبة",
+   "chapter_title": null,
+   "n": 250,
+   "file": "h129_03.ogg",
+   "duration": 16.06,
+   "bytes": 67496,
+   "chars": 198
+  },
+  {
+   "id": "h129_04",
+   "chapter": "الاستغفار و التوبة",
+   "chapter_title": null,
+   "n": 251,
+   "file": "h129_04.ogg",
+   "duration": 15.32,
+   "bytes": 64642,
+   "chars": 192
+  },
+  {
+   "id": "h129_05",
+   "chapter": "الاستغفار و التوبة",
+   "chapter_title": null,
+   "n": 252,
+   "file": "h129_05.ogg",
+   "duration": 9.71,
+   "bytes": 42293,
+   "chars": 114
+  },
+  {
+   "id": "h129_06",
+   "chapter": "الاستغفار و التوبة",
+   "chapter_title": null,
+   "n": 253,
+   "file": "h129_06.ogg",
+   "duration": 9.61,
+   "bytes": 42861,
+   "chars": 125
+  },
+  {
+   "id": "h130_01",
+   "chapter": "فضل التسبيح و التحميد، و التهليل، و التكبير",
+   "chapter_title": null,
+   "n": 254,
+   "file": "h130_01.ogg",
+   "duration": 13.85,
+   "bytes": 59798,
+   "chars": 154
+  },
+  {
+   "id": "h130_02",
+   "chapter": "فضل التسبيح و التحميد، و التهليل، و التكبير",
+   "chapter_title": null,
+   "n": 255,
+   "file": "h130_02.ogg",
+   "duration": 23.32,
+   "bytes": 96826,
+   "chars": 247
+  },
+  {
+   "id": "h130_03",
+   "chapter": "فضل التسبيح و التحميد، و التهليل، و التكبير",
+   "chapter_title": null,
+   "n": 256,
+   "file": "h130_03.ogg",
+   "duration": 16.49,
+   "bytes": 70490,
+   "chars": 197
+  },
+  {
+   "id": "h130_04",
+   "chapter": "فضل التسبيح و التحميد، و التهليل، و التكبير",
+   "chapter_title": null,
+   "n": 257,
+   "file": "h130_04.ogg",
+   "duration": 13.69,
+   "bytes": 58582,
+   "chars": 186
+  },
+  {
+   "id": "h130_05",
+   "chapter": "فضل التسبيح و التحميد، و التهليل، و التكبير",
+   "chapter_title": null,
+   "n": 258,
+   "file": "h130_05.ogg",
+   "duration": 23.97,
+   "bytes": 101172,
+   "chars": 285
+  },
+  {
+   "id": "h130_06",
+   "chapter": "فضل التسبيح و التحميد، و التهليل، و التكبير",
+   "chapter_title": null,
+   "n": 259,
+   "file": "h130_06.ogg",
+   "duration": 8.25,
+   "bytes": 36301,
+   "chars": 96
+  },
+  {
+   "id": "h130_07",
+   "chapter": "فضل التسبيح و التحميد، و التهليل، و التكبير",
+   "chapter_title": null,
+   "n": 260,
+   "file": "h130_07.ogg",
+   "duration": 17.59,
+   "bytes": 73258,
+   "chars": 212
+  },
+  {
+   "id": "h130_08",
+   "chapter": "فضل التسبيح و التحميد، و التهليل، و التكبير",
+   "chapter_title": null,
+   "n": 261,
+   "file": "h130_08.ogg",
+   "duration": 16.87,
+   "bytes": 70843,
+   "chars": 199
+  },
+  {
+   "id": "h130_09",
+   "chapter": "فضل التسبيح و التحميد، و التهليل، و التكبير",
+   "chapter_title": null,
+   "n": 262,
+   "file": "h130_09.ogg",
+   "duration": 42.98,
+   "bytes": 173749,
+   "chars": 448
+  },
+  {
+   "id": "h130_10",
+   "chapter": "فضل التسبيح و التحميد، و التهليل، و التكبير",
+   "chapter_title": null,
+   "n": 263,
+   "file": "h130_10.ogg",
+   "duration": 18.24,
+   "bytes": 76450,
+   "chars": 214
+  },
+  {
+   "id": "h130_11",
+   "chapter": "فضل التسبيح و التحميد، و التهليل، و التكبير",
+   "chapter_title": null,
+   "n": 264,
+   "file": "h130_11.ogg",
+   "duration": 8.43,
+   "bytes": 37093,
+   "chars": 96
+  },
+  {
+   "id": "h130_12",
+   "chapter": "فضل التسبيح و التحميد، و التهليل، و التكبير",
+   "chapter_title": null,
+   "n": 265,
+   "file": "h130_12.ogg",
+   "duration": 14.82,
+   "bytes": 61165,
+   "chars": 100
+  },
+  {
+   "id": "h131_01",
+   "chapter": "كيف كان النبي يسبح؟",
+   "chapter_title": null,
+   "n": 266,
+   "file": "h131_01.ogg",
+   "duration": 13.33,
+   "bytes": 56602,
+   "chars": 145
+  },
+  {
+   "id": "h132_01",
+   "chapter": "من أنواع الخير والآداب الجامعة",
+   "chapter_title": null,
+   "n": 267,
+   "file": "h132_01.ogg",
+   "duration": 36.39,
+   "bytes": 150104,
+   "chars": 483
+  }
+ ],
+ "total_bytes": 17131937
+}
