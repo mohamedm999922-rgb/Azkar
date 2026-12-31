@@ -1,6 +1,6 @@
-https://muse.ai/files/1386771921194074/1984442046050496/vtlr6u4zrpt1v5l1bonwdpn9/azkar-arm64-v1.0.85.apk
-32018236f3f6aea8865de60745af6feaafc076ee1d5d5ac76e60946747596102
+https://muse.ai/files/1386771921194074/2565995673803957/53wr2lrf26qmx6mw1ostluu9/azkar-arm64-v1.0.86.apk
+a0b7bb25a0fca33ecd1e240d26e1c9a2e08b5d0a82aae122344e38bfa2e8aa08
 97039548
-1.0.85
-86
-إصلاح تهنيجة دخلة البرنامج + أيقونة جديدة سماء ليلية هلال ذهبي
+1.0.86
+87
+إصلاح إذاعة القرآن الكريم من القاهرة
