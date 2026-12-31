@@ -3,6 +3,10 @@
 # (نفس طريقة GitHub Actions). الناتج RafiqAzkar-unsigned.ipa لـSideStore.
 # التشغيل يدوي فقط (Start new build) عشان الدقايق المجانية ما تتحرقش.
 # مفيش أي خطوة مدفوعة هنا، ومفيش حساب Apple Developer مطلوب.
+# إصلاح 31 ديسمبر: خطوة التغليف كانت بتقع بعد 6 ثواني — السبب الأرجح
+# `unzip -l | head` مع pipefail (SIGPIPE). دلوقتي مفيش pipe لـhead،
+# والنسخ بـditto عشان روابط Frameworks الرمزية ما تتكسرش،
+# ومن غير --sequesterRsrc عشان ما يطلعش __MACOSX جوّه الـIPA.
 
 workflows:
   ios-unsigned-ipa:
@@ -16,13 +20,14 @@ workflows:
     scripts:
       - name: download source zip
         script: |
-          set -euo pipefail
+          set -eu
           SOURCE_ZIP_URL=$(sed -n 1p ios-build/source.txt)
           SOURCE_ZIP_SHA256=$(sed -n 2p ios-build/source.txt)
           curl -fL "$SOURCE_ZIP_URL" -o source.zip
           echo "$SOURCE_ZIP_SHA256  source.zip" | shasum -a 256 -c -
-          mkdir -p app && unzip -q source.zip -d app
+          rm -rf app && mkdir -p app && unzip -q source.zip -d app
           ls app
+          grep '^version:' app/pubspec.yaml
       - name: pub get
         script: |
           cd app && flutter pub get
@@ -32,19 +37,30 @@ workflows:
       - name: build (no codesign)
         script: |
           cd app && flutter build ios --release --no-codesign
+          ls -la build/ios/iphoneos/
       - name: package unsigned IPA
         script: |
-          set -euo pipefail
+          set -eu
           APP="app/build/ios/iphoneos/Runner.app"
-          test -d "$APP"
+          if [ ! -d "$APP" ]; then
+            echo "Runner.app not at $APP — searching:"
+            find app/build -name 'Runner.app' -maxdepth 5 || true
+            exit 1
+          fi
           test -f "$APP/Info.plist"
           rm -rf Payload RafiqAzkar-unsigned.ipa
           mkdir Payload
-          cp -R "$APP" Payload/
+          /usr/bin/ditto "$APP" Payload/Runner.app
           rm -rf Payload/Runner.app/_CodeSignature
-          /usr/bin/ditto -c -k --sequesterRsrc --keepParent Payload RafiqAzkar-unsigned.ipa
+          rm -f Payload/Runner.app/embedded.mobileprovision
+          /usr/bin/ditto -c -k --keepParent Payload RafiqAzkar-unsigned.ipa
+          test -s RafiqAzkar-unsigned.ipa
           ls -lh RafiqAzkar-unsigned.ipa
-          unzip -l RafiqAzkar-unsigned.ipa | head -n 30
+          unzip -l RafiqAzkar-unsigned.ipa > /tmp/ipa-list.txt
+          grep -q 'Payload/Runner.app/Info.plist' /tmp/ipa-list.txt
+          grep -q 'Payload/Runner.app/Runner' /tmp/ipa-list.txt
+          sed -n '1,30p' /tmp/ipa-list.txt
+          echo "IPA OK"
     artifacts:
       - RafiqAzkar-unsigned.ipa
       - /tmp/xcodebuild_logs/*.log
