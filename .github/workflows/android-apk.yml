@@ -1,7 +1,8 @@
-# رفيق الذكر — نشر APK أندرويد 1.0.84 على GitHub Release بلينك ثابت،
-# وبعدها تحديث azkar/version.json. الـAPK بييجي من لينك مؤقت في
-# android-release/apk.txt وبيتتحقق من الهاش والحجم قبل النشر.
-name: Android APK release (1.0.84)
+# رفيق الذكر — نشر APK أندرويد على GitHub Release بلينك ثابت،
+# وبعدها تحديث azkar/version.json. النسخة والكود والهاش والحجم
+# والملاحظات بييجوا من android-release/apk.txt (6 سطور بالترتيب:
+# لينك مؤقت، sha256، الحجم، النسخة، الكود، الملاحظات).
+name: Android APK release
 
 on:
   workflow_dispatch:
@@ -19,41 +20,62 @@ concurrency:
 
 jobs:
   publish-apk:
-    name: Publish APK 1.0.84 to release
+    name: Publish APK to release
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
 
-      - name: Download APK and verify hash and size
+      - name: Read release info and download APK
         run: |
           set -euo pipefail
           APK_URL=$(sed -n 1p android-release/apk.txt)
           APK_SHA256=$(sed -n 2p android-release/apk.txt)
           APK_SIZE=$(sed -n 3p android-release/apk.txt)
-          curl -fL "$APK_URL" -o azkar-arm64-v1.0.84.apk
-          echo "$APK_SHA256  azkar-arm64-v1.0.84.apk" | sha256sum -c -
-          test "$(stat -c %s azkar-arm64-v1.0.84.apk)" = "$APK_SIZE"
-          ls -lh azkar-arm64-v1.0.84.apk
+          VERSION=$(sed -n 4p android-release/apk.txt)
+          CODE=$(sed -n 5p android-release/apk.txt)
+          NOTES=$(sed -n 6p android-release/apk.txt)
+          test -n "$VERSION" && test -n "$CODE"
+          echo "VERSION=$VERSION" >> "$GITHUB_ENV"
+          echo "CODE=$CODE" >> "$GITHUB_ENV"
+          echo "NOTES=$NOTES" >> "$GITHUB_ENV"
+          echo "APK_SHA256=$APK_SHA256" >> "$GITHUB_ENV"
+          echo "APK_SIZE=$APK_SIZE" >> "$GITHUB_ENV"
+          curl -fL "$APK_URL" -o "azkar-arm64-v$VERSION.apk"
+          echo "$APK_SHA256  azkar-arm64-v$VERSION.apk" | sha256sum -c -
+          test "$(stat -c %s "azkar-arm64-v$VERSION.apk")" = "$APK_SIZE"
+          ls -lh "azkar-arm64-v$VERSION.apk"
 
       - name: Write version.json with stable release URL
         run: |
           set -euo pipefail
-          cat > version.json <<'JSON'
-          {"apkUrl":"https://github.com/mohamedm999922-rgb/Azkar/releases/download/v1.0.84/azkar-arm64-v1.0.84.apk","latestVersion":"1.0.84","notes":"أصوات التسابيح الـ24 ركبت، كل تسبيحة بصوتها كل ربع ساعة من الفجر لبعد العشاء","sha256":"468f93559deca0491d777523d29fa89e144c0a554bea0652c720dd8570ef88e5","size":96602840,"versionCode":85}
-          JSON
-          python3 -m json.tool version.json
+          python3 - <<'PY'
+          import json, os
+          v = os.environ["VERSION"]
+          data = {
+              "apkUrl": f"https://github.com/mohamedm999922-rgb/Azkar/releases/download/v{v}/azkar-arm64-v{v}.apk",
+              "latestVersion": v,
+              "notes": os.environ["NOTES"],
+              "sha256": os.environ["APK_SHA256"],
+              "size": int(os.environ["APK_SIZE"]),
+              "versionCode": int(os.environ["CODE"]),
+          }
+          with open("version.json", "w", encoding="utf-8") as f:
+              json.dump(data, f, ensure_ascii=False, separators=(",", ":"))
+              f.write("\n")
+          print(json.dumps(data, ensure_ascii=False, indent=2))
+          PY
 
-      - name: Publish APK and version.json to GitHub Release v1.0.84
+      - name: Publish APK and version.json to GitHub Release
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          gh release view v1.0.84 --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1 || \
-            gh release create v1.0.84 --repo "$GITHUB_REPOSITORY" \
-              --title "رفيق الذكر 1.0.84" \
-              --notes "أصوات التسابيح الـ24 ركبت، كل تسبيحة بصوتها كل ربع ساعة من الفجر لبعد العشاء"
-          gh release upload v1.0.84 azkar-arm64-v1.0.84.apk version.json \
+          gh release view "v$VERSION" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1 || \
+            gh release create "v$VERSION" --repo "$GITHUB_REPOSITORY" \
+              --title "رفيق الذكر $VERSION" \
+              --notes "$NOTES"
+          gh release upload "v$VERSION" "azkar-arm64-v$VERSION.apk" version.json \
             --repo "$GITHUB_REPOSITORY" --clobber
 
       - name: Update azkar/version.json on main
@@ -66,6 +88,6 @@ jobs:
           if git diff --cached --quiet; then
             echo "version.json already up to date"
           else
-            git commit -m "publish 1.0.84 (code 85) with stable release APK link"
+            git commit -m "publish $VERSION (code $CODE) with stable release APK link"
             git push origin HEAD:main
           fi
