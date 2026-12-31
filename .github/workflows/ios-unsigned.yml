@@ -1,1 +1,96 @@
+# رفيق الذكر — بناء IPA بدون توقيع على GitHub Actions (macOS)
+# الناتج RafiqAzkar-unsigned.ipa صالح لـSideStore/AltStore (بيوقّعوه
+# بـApple ID صاحب الآيفون). الكود بييجي من زيب مؤقت لأن المشروع
+# مش مرفوع كله في الريبو ده (الريبو قناة تحديث أندرويد).
+name: iOS unsigned IPA (SideStore)
 
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'ios-build/source.txt'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ios-unsigned
+  cancel-in-progress: true
+
+
+jobs:
+  build-unsigned-ipa:
+    name: Build unsigned IPA
+    runs-on: macos-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Download source zip
+        run: |
+          set -euo pipefail
+          SOURCE_ZIP_URL=$(sed -n 1p ios-build/source.txt)
+          SOURCE_ZIP_SHA256=$(sed -n 2p ios-build/source.txt)
+          curl -fL "$SOURCE_ZIP_URL" -o source.zip
+          echo "$SOURCE_ZIP_SHA256  source.zip" | shasum -a 256 -c -
+          mkdir app && unzip -q source.zip -d app
+          ls app
+
+      - name: Set up Flutter (stable)
+        uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          cache: true
+
+      - name: Build iOS release (no codesign)
+        working-directory: app
+        run: |
+          set -o pipefail
+          {
+            flutter --version
+            flutter pub get
+            cd ios && pod install --repo-update && cd ..
+            flutter build ios --release --no-codesign -v
+          } 2>&1 | tee ../build.log
+
+      - name: Package unsigned IPA
+        if: success()
+        run: |
+          set -euo pipefail
+          APP="app/build/ios/iphoneos/Runner.app"
+          test -d "$APP"
+          test -f "$APP/Info.plist"
+          rm -rf Payload RafiqAzkar-unsigned.ipa
+          mkdir Payload
+          cp -R "$APP" Payload/
+          rm -rf Payload/Runner.app/_CodeSignature
+          /usr/bin/ditto -c -k --sequesterRsrc --keepParent Payload RafiqAzkar-unsigned.ipa
+          ls -lh RafiqAzkar-unsigned.ipa >> build.log
+          unzip -l RafiqAzkar-unsigned.ipa | head -n 30 >> build.log
+
+      - name: Publish IPA and build log to release
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          tail -c 2000000 build.log > build-tail.log || true
+          mv build-tail.log build.log
+          gh release view ios-unsigned --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1 || \
+            gh release create ios-unsigned --repo "$GITHUB_REPOSITORY" \
+              --title "رفيق الذكر iOS unsigned (SideStore)" \
+              --notes "IPA بدون توقيع للتثبيت بـSideStore. بيتحدث مع كل بناء." \
+              --prerelease
+          gh release upload ios-unsigned build.log --repo "$GITHUB_REPOSITORY" --clobber
+          if [ -f RafiqAzkar-unsigned.ipa ]; then
+            gh release upload ios-unsigned RafiqAzkar-unsigned.ipa --repo "$GITHUB_REPOSITORY" --clobber
+          fi
+
+      - name: Upload IPA artifact
+        if: success()
+        uses: actions/upload-artifact@v4
+        with:
+          name: rafiq-azkar-ios-unsigned-ipa
+          path: RafiqAzkar-unsigned.ipa
+          if-no-files-found: error
+          retention-days: 14
