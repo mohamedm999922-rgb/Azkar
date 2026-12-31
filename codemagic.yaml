@@ -1,0 +1,50 @@
+# رفيق الذكر — بناء IPA آيفون بدون توقيع على Codemagic (مجاني)
+# الريبو ده قناة تحديث، فالكود بييجي من زيب مؤقت مذكور في ios-build/source.txt
+# (نفس طريقة GitHub Actions). الناتج RafiqAzkar-unsigned.ipa لـSideStore.
+# التشغيل يدوي فقط (Start new build) عشان الدقايق المجانية ما تتحرقش.
+# مفيش أي خطوة مدفوعة هنا، ومفيش حساب Apple Developer مطلوب.
+
+workflows:
+  ios-unsigned-ipa:
+    name: iOS — IPA بدون توقيع (SideStore)
+    instance_type: mac_mini_m2
+    max_build_duration: 60
+    environment:
+      flutter: stable
+      xcode: latest
+      cocoapods: default
+    scripts:
+      - name: download source zip
+        script: |
+          set -euo pipefail
+          SOURCE_ZIP_URL=$(sed -n 1p ios-build/source.txt)
+          SOURCE_ZIP_SHA256=$(sed -n 2p ios-build/source.txt)
+          curl -fL "$SOURCE_ZIP_URL" -o source.zip
+          echo "$SOURCE_ZIP_SHA256  source.zip" | shasum -a 256 -c -
+          mkdir -p app && unzip -q source.zip -d app
+          ls app
+      - name: pub get
+        script: |
+          cd app && flutter pub get
+      - name: pod install
+        script: |
+          cd app/ios && pod install --repo-update
+      - name: build (no codesign)
+        script: |
+          cd app && flutter build ios --release --no-codesign
+      - name: package unsigned IPA
+        script: |
+          set -euo pipefail
+          APP="app/build/ios/iphoneos/Runner.app"
+          test -d "$APP"
+          test -f "$APP/Info.plist"
+          rm -rf Payload RafiqAzkar-unsigned.ipa
+          mkdir Payload
+          cp -R "$APP" Payload/
+          rm -rf Payload/Runner.app/_CodeSignature
+          /usr/bin/ditto -c -k --sequesterRsrc --keepParent Payload RafiqAzkar-unsigned.ipa
+          ls -lh RafiqAzkar-unsigned.ipa
+          unzip -l RafiqAzkar-unsigned.ipa | head -n 30
+    artifacts:
+      - RafiqAzkar-unsigned.ipa
+      - /tmp/xcodebuild_logs/*.log
