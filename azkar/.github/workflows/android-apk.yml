@@ -1,0 +1,71 @@
+# رفيق الذكر — نشر APK أندرويد 1.0.84 على GitHub Release بلينك ثابت،
+# وبعدها تحديث azkar/version.json. الـAPK بييجي من لينك مؤقت في
+# android-release/apk.txt وبيتتحقق من الهاش والحجم قبل النشر.
+name: Android APK release (1.0.84)
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/android-apk.yml'
+      - 'android-release/apk.txt'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: android-apk-release
+  cancel-in-progress: false
+
+jobs:
+  publish-apk:
+    name: Publish APK 1.0.84 to release
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Download APK and verify hash and size
+        run: |
+          set -euo pipefail
+          APK_URL=$(sed -n 1p android-release/apk.txt)
+          APK_SHA256=$(sed -n 2p android-release/apk.txt)
+          APK_SIZE=$(sed -n 3p android-release/apk.txt)
+          curl -fL "$APK_URL" -o azkar-arm64-v1.0.84.apk
+          echo "$APK_SHA256  azkar-arm64-v1.0.84.apk" | sha256sum -c -
+          test "$(stat -c %s azkar-arm64-v1.0.84.apk)" = "$APK_SIZE"
+          ls -lh azkar-arm64-v1.0.84.apk
+
+      - name: Write version.json with stable release URL
+        run: |
+          set -euo pipefail
+          cat > version.json <<'JSON'
+          {"apkUrl":"https://github.com/mohamedm999922-rgb/Azkar/releases/download/v1.0.84/azkar-arm64-v1.0.84.apk","latestVersion":"1.0.84","notes":"أصوات التسابيح الـ24 ركبت، كل تسبيحة بصوتها كل ربع ساعة من الفجر لبعد العشاء","sha256":"468f93559deca0491d777523d29fa89e144c0a554bea0652c720dd8570ef88e5","size":96602840,"versionCode":85}
+          JSON
+          python3 -m json.tool version.json
+
+      - name: Publish APK and version.json to GitHub Release v1.0.84
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh release view v1.0.84 --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1 || \
+            gh release create v1.0.84 --repo "$GITHUB_REPOSITORY" \
+              --title "رفيق الذكر 1.0.84" \
+              --notes "أصوات التسابيح الـ24 ركبت، كل تسبيحة بصوتها كل ربع ساعة من الفجر لبعد العشاء"
+          gh release upload v1.0.84 azkar-arm64-v1.0.84.apk version.json \
+            --repo "$GITHUB_REPOSITORY" --clobber
+
+      - name: Update azkar/version.json on main
+        run: |
+          set -euo pipefail
+          cp version.json azkar/version.json
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add azkar/version.json
+          if git diff --cached --quiet; then
+            echo "version.json already up to date"
+          else
+            git commit -m "publish 1.0.84 (code 85) with stable release APK link"
+            git push origin HEAD:main
+          fi
