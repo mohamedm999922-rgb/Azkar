@@ -1,0 +1,309 @@
+{
+  "meta": {
+    "app": "رفيق الذكر",
+    "design": "Rev 3 — معتمد نهائيًا (٢٤ شاشة × ٣ سمات + splash + شريطي المصحف)",
+    "canvas": { "width": 390, "height": 844, "devicePixelRatio": 2, "grid": 8, "safeAreaBottom": 0 },
+    "direction": "rtl",
+    "digits": "arabic-indic",
+    "notes": "كل المقاسات بوحدات dp منطقية على كانفس ٣٩٠×٨٤٤. الشفافية والبلور قيم CSS مقابلة لما يجب تنفيذه في Flutter (BackdropFilter)."
+  },
+
+  "typography": {
+    "families": {
+      "kufi": { "family": "Noto Kufi Arabic", "weights": [300, 400, 500, 600, 700], "usage": "العناوين وأرقام الأوقات والأسماء" },
+      "sans": { "family": "Noto Sans Arabic", "weights": [400, 500, 600, 700], "usage": "النصوص والوصف في السمة الفاتحة" },
+      "naskh": { "family": "Noto Naskh Arabic", "weights": [400, 600, 700], "usage": "الآيات والأذكار واسم السورة" }
+    },
+    "scale": {
+      "displayPrayerTime": 72,
+      "displayBeadsCount": 66,
+      "displayReaderNumber": 46,
+      "screenTitle": 19,
+      "sectionTitle": 15,
+      "cardTitle": 13,
+      "body": 13,
+      "bodySmall": 12.5,
+      "caption": 11.5,
+      "micro": 10.5,
+      "navLabel": 9,
+      "barLabel": 9,
+      "ayah": 16,
+      "ayahLineHeight": 2.1,
+      "surahHeader": 11.5,
+      "sheetRowLabel": 12.5
+    },
+    "lineHeights": { "title": 1.25, "body": 1.6, "ayah": 2.1, "caption": 1.7, "listRow": 1.3 },
+    "weights": { "light": 300, "regular": 400, "medium": 500, "semi": 600, "bold": 700 },
+    "letterSpacing": { "displayTime": "theme.ptimeLetterSpacing", "title": 0.0, "caption": 0.02 }
+  },
+
+  "spacing": {
+    "x1": 4, "x2": 8, "x3": 12, "x4": 16, "x5": 20, "x6": 24, "x8": 32,
+    "gutter": 20,
+    "cardPadding": 16,
+    "listRowHeight": 78,
+    "sheetRowHeight": 54,
+    "contentBottomInsetForNav": 78,
+    "sectionGap": 18
+  },
+
+  "radii": {
+    "chip": 11,
+    "card": "theme.radius",
+    "tile": "theme.radius",
+    "sheet": 22,
+    "pill": 999,
+    "iconTile": 12
+  },
+
+  "elevation": {
+    "sky": "none — الفصل بالحدود والخطوط الرفيعة",
+    "silver": "0 4 16 rgba(31,42,55,.07)",
+    "deep": "inset 0 1 0 rgba(255,255,255,.07) + توهج تركواز على المسبحة والأشرطة"
+  },
+
+  "themes": {
+    "sky": {
+      "id": "sky",
+      "name": "سماء وورق",
+      "tag": "أزرق داكن + ذهبي + ورق كريمي",
+      "brightness": "dark",
+      "colors": {
+        "bgGradient": ["#0B1B2B", "#0E2436"],
+        "surface": "#12293C",
+        "surfaceElevated": "#16314A",
+        "line": "#FFFFFF13",
+        "lineStrong": "#FFFFFF1F",
+        "ink": "#F2EDE3",
+        "muted": "#A6B7C6",
+        "goldText": "#E0C070",
+        "goldFill": "#C9A227",
+        "accent": "#2FB3A0",
+        "onFill": "#0A1420",
+        "navGlass": "#0B1B2B",
+        "navGlassAlpha": 0.70,
+        "navLine": "#FFFFFF1A",
+        "coverBg": "#C9A22712"
+      },
+      "typography": {
+        "head": "kufi", "body": "kufi", "serif": "naskh",
+        "bnameSize": 21, "prayerTimeSize": 72, "prayerTimeWeight": 500, "prayerTimeLetterSpacing": "0.04em"
+      },
+      "radius": 16
+    },
+
+    "silver": {
+      "id": "silver",
+      "name": "فاتح / فضي",
+      "tag": "أبيض + أزرق فاتح + أخضر فاتح (بدون ذهبي)",
+      "brightness": "light",
+      "colors": {
+        "bgGradient": ["#F4F7FA", "#E8EEF5"],
+        "surface": "#FFFFFF",
+        "surfaceElevated": "#FFFFFF",
+        "line": "#E3E9F0",
+        "lineStrong": "#D5DEE9",
+        "ink": "#1F2A37",
+        "muted": "#55647A",
+        "goldText": "#2F6FA8",
+        "goldFill": "#A9C4E4",
+        "accent": "#6FAF8E",
+        "onFill": "#152438",
+        "navGlass": "#FFFFFF",
+        "navGlassAlpha": 1.0,
+        "navLine": "#1F2A3717",
+        "coverBg": "#7FB3E81A",
+        "progressGradient": ["#7FB3E8", "#A8D5BA"]
+      },
+      "typography": {
+        "head": "kufi", "body": "sans", "serif": "naskh",
+        "bnameSize": 21, "prayerTimeSize": 72, "prayerTimeWeight": 500, "prayerTimeLetterSpacing": "0.02em"
+      },
+      "radius": 20
+    },
+
+    "deep": {
+      "id": "deep",
+      "name": "ليل عميق",
+      "tag": "أسود + تركواز + بلور",
+      "brightness": "dark",
+      "colors": {
+        "bgGradient": ["#05070A", "#080F12"],
+        "surfaceGradient": ["#FFFFFF1A", "#FFFFFF0B"],
+        "surface": "#0C1216",
+        "line": "#FFFFFF21",
+        "lineStrong": "#FFFFFF33",
+        "ink": "#EAF2F0",
+        "muted": "#8A9B9E",
+        "goldText": "#43C7B7",
+        "goldFill": "#2BB3A3",
+        "accent": "#2BB3A3",
+        "onFill": "#04120F",
+        "navGlass": "#05070A",
+        "navGlassAlpha": 0.70,
+        "navLine": "#FFFFFF17",
+        "coverBg": "#2BB3A314",
+        "glow": "#2BB3A359"
+      },
+      "typography": {
+        "head": "kufi", "body": "kufi", "serif": "naskh",
+        "bnameSize": 20, "prayerTimeSize": 70, "prayerTimeWeight": 300, "prayerTimeLetterSpacing": "0.06em",
+        "prayerTimeGlow": "0 0 26 rgba(43,179,163,.35)"
+      },
+      "radius": 18
+    }
+  },
+
+  "components": {
+    "appNav": {
+      "height": 64,
+      "items": 5,
+      "iconSize": 19,
+      "labelSize": 9,
+      "iconLabelGap": 5,
+      "paddingHorizontal": 10,
+      "background": "theme.navGlass @ theme.navGlassAlpha",
+      "blurSigma": 20,
+      "saturation": 1.08,
+      "borderTop": "1px theme.navLine",
+      "activeColor": "theme.goldText",
+      "inactiveColor": "theme.muted",
+      "contentBottomInset": 78
+    },
+
+    "mushafTopBar": {
+      "height": 46,
+      "paddingHorizontal": 16,
+      "background": "theme.mushafBarTint @ ~0.94 (شفاف فوق الورقة)",
+      "blurSigma": 20,
+      "borderBottom": "1px theme.mushafBarLine",
+      "slots": [
+        { "align": "start", "content": "الجزء الأول", "font": "naskh", "size": 12, "color": "theme.mushafBarText" },
+        { "align": "center", "content": "رقم الصفحة (عربي-هندي)", "font": "kufi", "size": 11.5, "weight": 600, "color": "theme.mushafBarAccent", "letterSpacing": "0.04em" },
+        { "align": "end", "content": "سورة البقرة", "font": "naskh", "size": 12, "color": "theme.mushafBarText" }
+      ],
+      "behavior": "يختفي مع الشريط السفلي عند الضغط على الصفحة، والصفحة تمتد مكانهما (bottomInset 26)"
+    },
+
+    "mushafBottomBar": {
+      "height": 118,
+      "rows": 2,
+      "itemsPerRow": 4,
+      "iconSize": 31,
+      "labelSize": 9,
+      "labelWeight": 500,
+      "activeLabelWeight": 700,
+      "rowTopInset": 12,
+      "rowGap": 4,
+      "paddingHorizontal": 6,
+      "blurSigma": 18,
+      "glassOpacity": 0.72,
+      "borderTop": "1px theme.mushafBarLine",
+      "shadow": "0 -12 26 -14 rgba(0,0,0,.4)",
+      "items": [
+        ["بحث", "الفهرس", "الأجزاء", "الصفحات"],
+        ["حفظ علامة", "انتقال إلى العلامة", "مشاركة", "المزيد"]
+      ],
+      "activeItem": "المزيد (بلون theme.mushafBarAccent)"
+    },
+
+    "mushafSheet": {
+      "radiusTop": 22,
+      "rowHeight": 54,
+      "iconSize": 31,
+      "labelSize": 12.5,
+      "labelWeight": 600,
+      "paddingTop": 9,
+      "paddingBottom": 14,
+      "grabHandle": { "width": 40, "height": 4, "radius": 2, "opacity": 0.55 },
+      "scrim": "#04080C73",
+      "scrimExcludes": "الشريط السفلي (الشريط يفضل ظاهر)",
+      "rows": ["أعمالنا", "الإعدادات", "عن التطبيق"],
+      "rowSeparator": "1px theme.line",
+      "chevron": "14×14، theme.muted، يسار الصف"
+    },
+
+    "listRow": {
+      "height": 78,
+      "iconSize": 40,
+      "titleSize": 13,
+      "subtitleSize": 11.5,
+      "divider": "1px theme.line",
+      "chevron": "14×14، theme.muted"
+    },
+
+    "card": {
+      "padding": 16,
+      "radius": "theme.radius",
+      "border": "1px theme.line",
+      "shadow": "theme.elevation"
+    },
+
+    "banner": { "height": 96, "artSize": 66, "gap": 14, "paddingHorizontal": 16 },
+
+    "tile": { "height": 94, "iconSize": 42, "padding": "11 14 12" },
+
+    "chips": { "height": 30, "radius": 20, "fontSize": 10.5, "gap": 8 }
+  },
+
+  "navBarColors": {
+    "note": "خيار «لون الشريط السفلي» تحت «لون التميز» — ٥ خيارات، الشفافية ثابتة ~٧٠٪ والبلور ٢٠px",
+    "options": [
+      { "id": "auto", "label": "تلقائي", "bg": "theme.navGlass", "alpha": 0.70, "ink": "theme.ink", "selected": true },
+      { "id": "dark", "label": "داكن", "bg": "#0B1B2B", "alpha": 0.70, "ink": "#F2EDE3" },
+      { "id": "teal", "label": "تركواز", "bg": "#2BB3A3", "alpha": 0.70, "ink": "#04120F" },
+      { "id": "gold", "label": "ذهبي", "bg": "#C9A227", "alpha": 0.72, "ink": "#2A1F03" },
+      { "id": "cream", "label": "أبيض كريمي", "bg": "#FFFDF7", "alpha": 0.75, "ink": "#1F2A37" }
+    ]
+  },
+
+  "accentColors": [
+    { "id": "gold", "hex": "#C9A227", "name": "ذهبي" },
+    { "id": "teal", "hex": "#2BB3A3", "name": "تركواز" },
+    { "id": "blue", "hex": "#A9C4E4", "name": "أزرق فاتح" },
+    { "id": "green", "hex": "#A8D5BA", "name": "أخضر فاتح" }
+  ],
+
+  "mushaf": {
+    "page": {
+      "frameInset": 9,
+      "frameBorder": "1px",
+      "textInsetHorizontal": 19,
+      "textTop": 86,
+      "textBottomWithBars": 118,
+      "textBottomBarsHidden": 26,
+      "ayahFontSize": 16,
+      "ayahLineHeight": 2.1,
+      "ayahNumber": { "size": 18, "fontSize": 10, "weight": 600, "border": "1px", "marginHorizontal": 4 },
+      "surahHeaderTop": 52,
+      "surahHeaderSize": 11.5,
+      "rule": "1px خط أفقي رفيع تحت اسم السورة",
+      "paper": {
+        "sky": { "gradient": ["#FFFDF6", "#F5EDDA", "#EDE2C8"], "ink": "#241C0C", "surahInk": "#7A6128", "rule": "#78602842", "ayahInk": "#6B5520" },
+        "silver": { "gradient": ["#FFFFFF", "#F8FBFE", "#EDF3F9"], "ink": "#1E2A36", "surahInk": "#4B6B8A", "rule": "#6E8CAF57", "ayahInk": "#2F6FA8" },
+        "deep": { "gradient": ["#0E151A", "#0A1015", "#070B0E"], "ink": "#E6DFCC", "surahInk": "#8FA9A4", "rule": "#2BB3A338", "ayahInk": "#4FD3C0" }
+      }
+    },
+    "bars": {
+      "tint": { "sky": "#48525A", "silver": "#E9F0F8", "deep": "#080C10" },
+      "text": { "sky": "#E8EFF6", "silver": "#33495F", "deep": "#DDE7EA" },
+      "accent": { "sky": "#F2CE72", "silver": "#8A5F12", "deep": "#6FE3D2" },
+      "line": { "sky": "#FFFFFF24", "silver": "#6E8CAF33", "deep": "#2BB3A32E" },
+      "sheetBg": { "sky": "#12293C", "silver": "#FFFFFF", "deep": "#0E1519" }
+    },
+    "contrastMeasured": {
+      "bottomBarLabels": { "sky": 6.36, "silver": 7.67, "deep": 14.73 },
+      "topBarText": { "sky": 6.57, "silver": 7.31, "deep": 14.86 },
+      "target": 4.5
+    }
+  },
+
+  "assets": {
+    "icons": "assets/icons/svg/<theme>/<icon>.svg و assets/icons/png/<theme>/<icon>_<size>.png",
+    "iconSizes": [96, 72, 48, 32],
+    "iconCanvas": 128,
+    "iconNames": ["sun", "moon", "sleep", "book", "beads", "library", "search", "index", "juz", "pages", "bookmark", "jump", "share", "more", "shield"],
+    "splash": "assets/splash/",
+    "mockups": "assets/mockups/"
+  }
+}
