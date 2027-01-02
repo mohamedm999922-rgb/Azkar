@@ -1,4 +1,4 @@
-const CACHE='rafiq-web-1088-v2';
+const CACHE='rafiq-web-1092-v1';
 const BIN=/\.(png|jpe?g|webp|gif|ttf|otf|woff2?|gz|bin|mp3|m4a|ogg|wav|ico)$/i;
 self.addEventListener('install',e=>{self.skipWaiting()});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});
