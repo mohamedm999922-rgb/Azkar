@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>متابعة رفيق الذكر</title>
+<meta name="description" content="لوحة متابعة تحميلات برنامج رفيق الذكر من أول ما نزل">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#0b1c2c">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="متابعة رفيق الذكر">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" href="icon-192.png">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;background:linear-gradient(180deg,#0b1c2c,#10293f);color:#f5efe0;padding:20px 16px 40px;min-height:100vh}
+h1{color:#e8c476;font-size:26px;margin:8px 0 4px}.sub{color:#9db4c6;margin:0 0 18px;font-size:14px}
+.card{background:rgba(255,255,255,.06);border:1px solid rgba(232,196,118,.35);border-radius:18px;padding:18px;margin:0 0 14px}
+.total{font-size:52px;font-weight:800;color:#e8c476;line-height:1.1}
+.row{display:flex;gap:12px}.row .card{flex:1;text-align:center}
+.big{font-size:24px;font-weight:700;color:#e8c476}.lbl{color:#9db4c6;font-size:13px;margin-top:4px}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th{color:#e8c476;text-align:right;padding:10px 8px;border-bottom:2px solid rgba(232,196,118,.4)}
+td{padding:10px 8px;border-bottom:1px solid rgba(255,255,255,.1)}
+tr.latest td{color:#ffe9b0;font-weight:700}
+.note{color:#9db4c6;font-size:13px;line-height:1.9}
+button{background:#e8c476;color:#0b1c2c;border:0;border-radius:999px;padding:10px 22px;font-size:15px;font-weight:700;font-family:inherit;cursor:pointer}
+#status{color:#9db4c6;font-size:13px;margin-top:10px}
+</style>
+</head>
+<body>
+<h1>🌙 متابعة رفيق الذكر</h1>
+<p class="sub">كل حاجة من أول ما البرنامج نزل — أعداد التحميل من GitHub</p>
+
+<div class="card" style="text-align:center">
+  <div class="lbl">إجمالي مرات تحميل البرنامج (APK)</div>
+  <div class="total" id="total">٢١</div>
+  <div class="lbl" id="updated">أرقام ٢ يناير ٢٠٢٧ — بتتحدث حيًا عند الفتح</div>
+</div>
+
+<div class="row">
+  <div class="card"><div class="big" id="androidVer">1.0.92</div><div class="lbl">المنشور حاليًا على أندرويد</div></div>
+  <div class="card"><div class="big" id="webVer">1.0.92</div><div class="lbl">نسخة الويب / آيفون الحالية</div></div>
+</div>
+
+<div class="card">
+  <table>
+    <thead><tr><th>النسخة</th><th>تاريخ النشر</th><th>التحميلات</th></tr></thead>
+    <tbody id="rows">
+      <tr class="latest"><td>1.0.92</td><td>٢ يناير ٢٠٢٧</td><td>٨</td></tr>
+      <tr><td>1.0.87</td><td>٣١ ديسمبر ٢٠٢٦</td><td>٥</td></tr>
+      <tr><td>1.0.86</td><td>٣١ ديسمبر ٢٠٢٦</td><td>٥</td></tr>
+      <tr><td>1.0.85</td><td>٣١ ديسمبر ٢٠٢٦</td><td>٣</td></tr>
+      <tr><td>1.0.84</td><td>٣١ ديسمبر ٢٠٢٦</td><td>٠</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<div class="card note">
+  <b style="color:#e8c476">اللي مش معروف:</b> مين نزّل البرنامج بالأسماء، ومين فتحه، وعدد الموبايلات — دي مش بتظهر من لينك التحميل، ومفيش عدّاد فتحات مفعّل في البرنامج. الأرقام اللي فوق تحميلات APK بس من GitHub، من غير أي بيانات شخصية.
+  <div id="status"></div>
+</div>
+
+<div style="text-align:center"><button onclick="load()">🔄 حدّث الأرقام</button></div>
+
+<script>
+var REPO='mohamedm999922-rgb/Azkar';
+function ar(n){return Number(n).toLocaleString('ar-EG');}
+function fmtDate(iso){
+  try{return new Date(iso).toLocaleDateString('ar-EG',{day:'numeric',month:'long',year:'numeric'});}
+  catch(e){return iso.slice(0,10);}
+}
+async function load(){
+  var st=document.getElementById('status');
+  try{
+    var r=await fetch('https://api.github.com/repos/'+REPO+'/releases?per_page=100');
+    if(!r.ok) throw new Error(r.status);
+    var rels=await r.json();
+    var rows=rels.filter(function(x){return !x.prerelease;}).map(function(x){
+      var dl=(x.assets||[]).filter(function(a){return /\.apk$/i.test(a.name);})
+        .reduce(function(s,a){return s+(a.download_count||0);},0);
+      return {tag:x.tag_name.replace(/^v/,''),date:x.published_at,dl:dl};
+    });
+    var total=rows.reduce(function(s,x){return s+x.dl;},0);
+    document.getElementById('total').textContent=ar(total);
+    document.getElementById('rows').innerHTML=rows.map(function(x,i){
+      return '<tr'+(i===0?' class="latest"':'')+'><td>'+x.tag+'</td><td>'+fmtDate(x.date)+'</td><td>'+ar(x.dl)+'</td></tr>';
+    }).join('');
+    document.getElementById('updated').textContent='آخر تحديث: '+new Date().toLocaleString('ar-EG');
+    st.textContent='';
+  }catch(e){
+    st.textContent='ما قدرناش نجيب أرقام حية دلوقتي، دي آخر أرقام محفوظة.';
+  }
+  try{
+    var a=await (await fetch('../azkar/version.json',{cache:'no-store'})).json();
+    if(a.latestVersion) document.getElementById('androidVer').textContent=a.latestVersion;
+  }catch(e){}
+  try{
+    var w=await (await fetch('../web/version.json',{cache:'no-store'})).json();
+    if(w.version) document.getElementById('webVer').textContent=w.version;
+  }catch(e){}
+}
+load();
+if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js');}
+</script>
+</body>
+</html>
